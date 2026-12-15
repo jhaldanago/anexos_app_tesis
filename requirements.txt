@@ -1,6 +1,0 @@
-tensorflow==2.21.0
-flask
-opencv-python-headless
-numpy
-h5py
-Pillow
