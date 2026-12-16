@@ -1,0 +1,8 @@
+﻿clase,coincide_con_auxiliar_confirmada,decision_identidad,archivos
+,False,reserva_documentacion_primaria_incompleta,1834
+,True,reserva_documentacion_primaria_incompleta,152
+AgeDegeneration,True,candidata,69
+DiabeticRetinopathy,False,candidata,401
+Healthy,False,candidata,668
+Healthy,False,reserva_sin_copia_tecnicamente_apta,1
+Myopia,True,candidata,75

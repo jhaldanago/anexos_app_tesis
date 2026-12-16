@@ -1,0 +1,77 @@
+{
+  "firma": "e551487173b5236d03db9d97c4f5cbab4b23a294f60686bd4f3e4032b43b2746",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "firma_backbone": "c76202eccf256e1e768329a14916dc7f9f09353ccb9d5f9fdfd16cbdff6f3a1b",
+  "clases": [
+    "AgeDegeneration",
+    "Cataract",
+    "DiabeticRetinopathy",
+    "Glaucoma",
+    "Healthy",
+    "Myopia"
+  ],
+  "modelos": [
+    "densenet121",
+    "resnet50"
+  ],
+  "brazos": [
+    "control",
+    "ponderado"
+  ],
+  "configuracion": {
+    "semilla": 42,
+    "entrada": [
+      224,
+      224,
+      3
+    ],
+    "batch_size": 16,
+    "epocas": 30,
+    "learning_rate": 0.001,
+    "optimizador": "Adam",
+    "loss": "SparseCategoricalCrossentropy",
+    "monitor": "val_macro_f1",
+    "early_patience": 8,
+    "lr_patience": 4,
+    "lr_factor": 0.5,
+    "lr_min": 1e-06,
+    "min_delta": 0.0,
+    "backbone_congelado": true,
+    "backbone_training": false,
+    "aumentacion": false,
+    "unidades_dense": 256,
+    "dropout": 0.3,
+    "preprocesamiento_en_modelo": true,
+    "precision": "float32",
+    "paralelismo_lectura": 2,
+    "prefetch": 1,
+    "cabezas": "reinicializacion GlorotUniform 42/44, dropout seed 43",
+    "intervencion": "pesos N/(6*n_c) en loss train; pesos 1 en control; valid sin ponderacion",
+    "extraccion": "GlobalAveragePooling2D, modo inferencia"
+  },
+  "entorno": {
+    "python": "3.11.18",
+    "tensorflow": "2.17.0",
+    "keras": "3.4.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "sklearn": "1.9.1",
+    "plataforma": "Windows-10-10.0.19045-SP0",
+    "dispositivo": [
+      "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+    ],
+    "determinismo": "activado"
+  },
+  "pesos": [
+    4.083056478405315,
+    1.188588007736944,
+    0.5245411865130175,
+    0.9185351270553064,
+    0.5866348448687351,
+    4.673003802281369
+  ],
+  "origen_modelos": {
+    "densenet121": "24530b2c6ea619b469f778f2f6e0b4a40140f190de3bbb96ac3fd09bcbf8a38d",
+    "resnet50": "1bfc272028333777da8f9b6e7b8b63fe4873ed23db04881c56a105d5d31a6cde"
+  }
+}

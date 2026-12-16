@@ -1,0 +1,13 @@
+{
+  "fecha_utc": "2026-12-02T15:40:42.445656+00:00",
+  "modelo_sha256": "2d78aaec876cb5e00becced363d478e6b7d387b3e22a8f9d76c2af15ee490a14",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "n_test": 1578,
+  "n_verificados": 1578,
+  "fallos": 0,
+  "gradcam_verificados": 1379,
+  "modo": "test_completo",
+  "reentrenamiento": false,
+  "segundos_mediana": 1.001971,
+  "segundos_p95": 2.18507325
+}

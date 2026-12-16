@@ -1,0 +1,97 @@
+﻿split,clase,fuente,n_imagenes,total_clase,proporcion_fuente,fuentes_presentes,fuente_dominante,proporcion_maxima,fuente_unica
+total,AgeDegeneration,AMDNet23,361,430,0.8395348837209302,2,AMDNet23,0.8395348837209302,False
+total,AgeDegeneration,Eye Diseases Classification,0,430,0.0,2,AMDNet23,0.8395348837209302,False
+total,AgeDegeneration,Mendeley – Retinal Disease Dataset,0,430,0.0,2,AMDNet23,0.8395348837209302,False
+total,AgeDegeneration,RFMiD,69,430,0.16046511627906976,2,AMDNet23,0.8395348837209302,False
+total,Cataract,AMDNet23,452,1478,0.30581867388362655,2,Eye Diseases Classification,0.6941813261163735,False
+total,Cataract,Eye Diseases Classification,1026,1478,0.6941813261163735,2,Eye Diseases Classification,0.6941813261163735,False
+total,Cataract,Mendeley – Retinal Disease Dataset,0,1478,0.0,2,Eye Diseases Classification,0.6941813261163735,False
+total,Cataract,RFMiD,0,1478,0.0,2,Eye Diseases Classification,0.6941813261163735,False
+total,DiabeticRetinopathy,AMDNet23,478,3347,0.14281446071108456,4,Mendeley – Retinal Disease Dataset,0.4167911562593367,False
+total,DiabeticRetinopathy,Eye Diseases Classification,1073,3347,0.3205855990439199,4,Mendeley – Retinal Disease Dataset,0.4167911562593367,False
+total,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,1395,3347,0.4167911562593367,4,Mendeley – Retinal Disease Dataset,0.4167911562593367,False
+total,DiabeticRetinopathy,RFMiD,401,3347,0.11980878398565879,4,Mendeley – Retinal Disease Dataset,0.4167911562593367,False
+total,Glaucoma,AMDNet23,0,1911,0.0,2,Eye Diseases Classification,0.5164835164835165,False
+total,Glaucoma,Eye Diseases Classification,987,1911,0.5164835164835165,2,Eye Diseases Classification,0.5164835164835165,False
+total,Glaucoma,Mendeley – Retinal Disease Dataset,924,1911,0.4835164835164835,2,Eye Diseases Classification,0.5164835164835165,False
+total,Glaucoma,RFMiD,0,1911,0.0,2,Eye Diseases Classification,0.5164835164835165,False
+total,Healthy,AMDNet23,476,2992,0.1590909090909091,4,Eye Diseases Classification,0.35862299465240643,False
+total,Healthy,Eye Diseases Classification,1073,2992,0.35862299465240643,4,Eye Diseases Classification,0.35862299465240643,False
+total,Healthy,Mendeley – Retinal Disease Dataset,775,2992,0.259024064171123,4,Eye Diseases Classification,0.35862299465240643,False
+total,Healthy,RFMiD,668,2992,0.2232620320855615,4,Eye Diseases Classification,0.35862299465240643,False
+total,Myopia,AMDNet23,0,375,0.0,2,Mendeley – Retinal Disease Dataset,0.8,False
+total,Myopia,Eye Diseases Classification,0,375,0.0,2,Mendeley – Retinal Disease Dataset,0.8,False
+total,Myopia,Mendeley – Retinal Disease Dataset,300,375,0.8,2,Mendeley – Retinal Disease Dataset,0.8,False
+total,Myopia,RFMiD,75,375,0.2,2,Mendeley – Retinal Disease Dataset,0.8,False
+train,AgeDegeneration,AMDNet23,253,301,0.840531561461794,2,AMDNet23,0.840531561461794,False
+train,AgeDegeneration,Eye Diseases Classification,0,301,0.0,2,AMDNet23,0.840531561461794,False
+train,AgeDegeneration,Mendeley – Retinal Disease Dataset,0,301,0.0,2,AMDNet23,0.840531561461794,False
+train,AgeDegeneration,RFMiD,48,301,0.15946843853820597,2,AMDNet23,0.840531561461794,False
+train,Cataract,AMDNet23,316,1034,0.3056092843326886,2,Eye Diseases Classification,0.6943907156673114,False
+train,Cataract,Eye Diseases Classification,718,1034,0.6943907156673114,2,Eye Diseases Classification,0.6943907156673114,False
+train,Cataract,Mendeley – Retinal Disease Dataset,0,1034,0.0,2,Eye Diseases Classification,0.6943907156673114,False
+train,Cataract,RFMiD,0,1034,0.0,2,Eye Diseases Classification,0.6943907156673114,False
+train,DiabeticRetinopathy,AMDNet23,334,2343,0.14255228339735382,4,Mendeley – Retinal Disease Dataset,0.41698676909944515,False
+train,DiabeticRetinopathy,Eye Diseases Classification,751,2343,0.32052923602219374,4,Mendeley – Retinal Disease Dataset,0.41698676909944515,False
+train,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,977,2343,0.41698676909944515,4,Mendeley – Retinal Disease Dataset,0.41698676909944515,False
+train,DiabeticRetinopathy,RFMiD,281,2343,0.11993171148100726,4,Mendeley – Retinal Disease Dataset,0.41698676909944515,False
+train,Glaucoma,AMDNet23,0,1338,0.0,2,Eye Diseases Classification,0.5164424514200299,False
+train,Glaucoma,Eye Diseases Classification,691,1338,0.5164424514200299,2,Eye Diseases Classification,0.5164424514200299,False
+train,Glaucoma,Mendeley – Retinal Disease Dataset,647,1338,0.48355754857997013,2,Eye Diseases Classification,0.5164424514200299,False
+train,Glaucoma,RFMiD,0,1338,0.0,2,Eye Diseases Classification,0.5164424514200299,False
+train,Healthy,AMDNet23,333,2095,0.15894988066825777,4,Eye Diseases Classification,0.358472553699284,False
+train,Healthy,Eye Diseases Classification,751,2095,0.358472553699284,4,Eye Diseases Classification,0.358472553699284,False
+train,Healthy,Mendeley – Retinal Disease Dataset,543,2095,0.2591885441527446,4,Eye Diseases Classification,0.358472553699284,False
+train,Healthy,RFMiD,468,2095,0.2233890214797136,4,Eye Diseases Classification,0.358472553699284,False
+train,Myopia,AMDNet23,0,263,0.0,2,Mendeley – Retinal Disease Dataset,0.7984790874524715,False
+train,Myopia,Eye Diseases Classification,0,263,0.0,2,Mendeley – Retinal Disease Dataset,0.7984790874524715,False
+train,Myopia,Mendeley – Retinal Disease Dataset,210,263,0.7984790874524715,2,Mendeley – Retinal Disease Dataset,0.7984790874524715,False
+train,Myopia,RFMiD,53,263,0.20152091254752852,2,Mendeley – Retinal Disease Dataset,0.7984790874524715,False
+valid,AgeDegeneration,AMDNet23,54,65,0.8307692307692308,2,AMDNet23,0.8307692307692308,False
+valid,AgeDegeneration,Eye Diseases Classification,0,65,0.0,2,AMDNet23,0.8307692307692308,False
+valid,AgeDegeneration,Mendeley – Retinal Disease Dataset,0,65,0.0,2,AMDNet23,0.8307692307692308,False
+valid,AgeDegeneration,RFMiD,11,65,0.16923076923076924,2,AMDNet23,0.8307692307692308,False
+valid,Cataract,AMDNet23,68,222,0.3063063063063063,2,Eye Diseases Classification,0.6936936936936937,False
+valid,Cataract,Eye Diseases Classification,154,222,0.6936936936936937,2,Eye Diseases Classification,0.6936936936936937,False
+valid,Cataract,Mendeley – Retinal Disease Dataset,0,222,0.0,2,Eye Diseases Classification,0.6936936936936937,False
+valid,Cataract,RFMiD,0,222,0.0,2,Eye Diseases Classification,0.6936936936936937,False
+valid,DiabeticRetinopathy,AMDNet23,72,502,0.14342629482071714,4,Mendeley – Retinal Disease Dataset,0.4163346613545817,False
+valid,DiabeticRetinopathy,Eye Diseases Classification,161,502,0.3207171314741036,4,Mendeley – Retinal Disease Dataset,0.4163346613545817,False
+valid,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,209,502,0.4163346613545817,4,Mendeley – Retinal Disease Dataset,0.4163346613545817,False
+valid,DiabeticRetinopathy,RFMiD,60,502,0.11952191235059761,4,Mendeley – Retinal Disease Dataset,0.4163346613545817,False
+valid,Glaucoma,AMDNet23,0,287,0.0,2,Eye Diseases Classification,0.5156794425087108,False
+valid,Glaucoma,Eye Diseases Classification,148,287,0.5156794425087108,2,Eye Diseases Classification,0.5156794425087108,False
+valid,Glaucoma,Mendeley – Retinal Disease Dataset,139,287,0.4843205574912892,2,Eye Diseases Classification,0.5156794425087108,False
+valid,Glaucoma,RFMiD,0,287,0.0,2,Eye Diseases Classification,0.5156794425087108,False
+valid,Healthy,AMDNet23,72,449,0.1603563474387528,4,Eye Diseases Classification,0.3585746102449889,False
+valid,Healthy,Eye Diseases Classification,161,449,0.3585746102449889,4,Eye Diseases Classification,0.3585746102449889,False
+valid,Healthy,Mendeley – Retinal Disease Dataset,116,449,0.2583518930957684,4,Eye Diseases Classification,0.3585746102449889,False
+valid,Healthy,RFMiD,100,449,0.22271714922049,4,Eye Diseases Classification,0.3585746102449889,False
+valid,Myopia,AMDNet23,0,56,0.0,2,Mendeley – Retinal Disease Dataset,0.8035714285714286,False
+valid,Myopia,Eye Diseases Classification,0,56,0.0,2,Mendeley – Retinal Disease Dataset,0.8035714285714286,False
+valid,Myopia,Mendeley – Retinal Disease Dataset,45,56,0.8035714285714286,2,Mendeley – Retinal Disease Dataset,0.8035714285714286,False
+valid,Myopia,RFMiD,11,56,0.19642857142857142,2,Mendeley – Retinal Disease Dataset,0.8035714285714286,False
+test,AgeDegeneration,AMDNet23,54,64,0.84375,2,AMDNet23,0.84375,False
+test,AgeDegeneration,Eye Diseases Classification,0,64,0.0,2,AMDNet23,0.84375,False
+test,AgeDegeneration,Mendeley – Retinal Disease Dataset,0,64,0.0,2,AMDNet23,0.84375,False
+test,AgeDegeneration,RFMiD,10,64,0.15625,2,AMDNet23,0.84375,False
+test,Cataract,AMDNet23,68,222,0.3063063063063063,2,Eye Diseases Classification,0.6936936936936937,False
+test,Cataract,Eye Diseases Classification,154,222,0.6936936936936937,2,Eye Diseases Classification,0.6936936936936937,False
+test,Cataract,Mendeley – Retinal Disease Dataset,0,222,0.0,2,Eye Diseases Classification,0.6936936936936937,False
+test,Cataract,RFMiD,0,222,0.0,2,Eye Diseases Classification,0.6936936936936937,False
+test,DiabeticRetinopathy,AMDNet23,72,502,0.14342629482071714,4,Mendeley – Retinal Disease Dataset,0.4163346613545817,False
+test,DiabeticRetinopathy,Eye Diseases Classification,161,502,0.3207171314741036,4,Mendeley – Retinal Disease Dataset,0.4163346613545817,False
+test,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,209,502,0.4163346613545817,4,Mendeley – Retinal Disease Dataset,0.4163346613545817,False
+test,DiabeticRetinopathy,RFMiD,60,502,0.11952191235059761,4,Mendeley – Retinal Disease Dataset,0.4163346613545817,False
+test,Glaucoma,AMDNet23,0,286,0.0,2,Eye Diseases Classification,0.5174825174825175,False
+test,Glaucoma,Eye Diseases Classification,148,286,0.5174825174825175,2,Eye Diseases Classification,0.5174825174825175,False
+test,Glaucoma,Mendeley – Retinal Disease Dataset,138,286,0.4825174825174825,2,Eye Diseases Classification,0.5174825174825175,False
+test,Glaucoma,RFMiD,0,286,0.0,2,Eye Diseases Classification,0.5174825174825175,False
+test,Healthy,AMDNet23,71,448,0.15848214285714285,4,Eye Diseases Classification,0.359375,False
+test,Healthy,Eye Diseases Classification,161,448,0.359375,4,Eye Diseases Classification,0.359375,False
+test,Healthy,Mendeley – Retinal Disease Dataset,116,448,0.25892857142857145,4,Eye Diseases Classification,0.359375,False
+test,Healthy,RFMiD,100,448,0.22321428571428573,4,Eye Diseases Classification,0.359375,False
+test,Myopia,AMDNet23,0,56,0.0,2,Mendeley – Retinal Disease Dataset,0.8035714285714286,False
+test,Myopia,Eye Diseases Classification,0,56,0.0,2,Mendeley – Retinal Disease Dataset,0.8035714285714286,False
+test,Myopia,Mendeley – Retinal Disease Dataset,45,56,0.8035714285714286,2,Mendeley – Retinal Disease Dataset,0.8035714285714286,False
+test,Myopia,RFMiD,11,56,0.19642857142857142,2,Mendeley – Retinal Disease Dataset,0.8035714285714286,False

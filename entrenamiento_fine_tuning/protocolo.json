@@ -1,0 +1,108 @@
+{
+  "firma": "234b5b5c4c30634c608344c941ebf153c78786dcd6c3fe00b2784adc72253dcb",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "firma_backbone": "c76202eccf256e1e768329a14916dc7f9f09353ccb9d5f9fdfd16cbdff6f3a1b",
+  "firma_ponderacion": "e551487173b5236d03db9d97c4f5cbab4b23a294f60686bd4f3e4032b43b2746",
+  "clases": [
+    "AgeDegeneration",
+    "Cataract",
+    "DiabeticRetinopathy",
+    "Glaucoma",
+    "Healthy",
+    "Myopia"
+  ],
+  "modelos": [
+    "densenet121",
+    "resnet50"
+  ],
+  "configuracion": {
+    "semilla": 42,
+    "entrada": [
+      224,
+      224,
+      3
+    ],
+    "batch_size": 16,
+    "epocas": 15,
+    "learning_rate": 1e-05,
+    "optimizador": "Adam nuevo",
+    "loss": "SparseCategoricalCrossentropy",
+    "monitor": "val_macro_f1",
+    "early_patience": 8,
+    "lr_patience": 4,
+    "lr_factor": 0.5,
+    "lr_min": 1e-07,
+    "min_delta": 0.0,
+    "backbone_training": false,
+    "batchnorm_congelada": true,
+    "aumentacion": false,
+    "unidades_dense": 256,
+    "dropout": 0.3,
+    "preprocesamiento_en_modelo": true,
+    "precision": "float32",
+    "paralelismo_lectura": 2,
+    "prefetch": 1,
+    "descongelacion": "Conv2D final selectiva; cabeza original entrenable",
+    "prefijos": {
+      "densenet121": [
+        "conv5_block13_",
+        "conv5_block14_",
+        "conv5_block15_",
+        "conv5_block16_"
+      ],
+      "resnet50": [
+        "conv5_block3_"
+      ]
+    },
+    "seleccion": {
+      "densenet121": "control",
+      "resnet50": "ponderado"
+    },
+    "comparador": "checkpoint padre epoca 0, no control de continuacion adicional"
+  },
+  "entorno": {
+    "python": "3.11.18",
+    "tensorflow": "2.17.0",
+    "keras": "3.4.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "sklearn": "1.9.1",
+    "plataforma": "Windows-10-10.0.19045-SP0",
+    "dispositivo": [
+      "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+    ],
+    "determinismo": "activado"
+  },
+  "pesos": [
+    4.083056478405315,
+    1.188588007736944,
+    0.5245411865130175,
+    0.9185351270553064,
+    0.5866348448687351,
+    4.673003802281369
+  ],
+  "padres": {
+    "densenet121": {
+      "sha_modelo": "dfab129e336e9ae40f533b794364fe3fa9b81f4f885cb4211261d54e1c92da23",
+      "backbone": "densenet121",
+      "sha_valid": "30d0b787be3964e3a09a57ae93ff24055cb76a32a61b963b7ef33f89b24e10c8",
+      "sha_metricas": "94d75d1e43c1ddbbfecb5dd5b24aaa29254b9ba3a8cd4d2b5f0676c5db5af5ac",
+      "sha_acta": "2fe838c161da7fff4408c699e4a5c22d2afe49aefb3533965509514c7e107aad",
+      "sha_resultado": "6ea12837514da95e6ec456fee1c80d0adf027b2234975afab7ee869760744a8b",
+      "mejor_epoca": 22,
+      "macro_f1": 0.8526914951064372
+    },
+    "resnet50": {
+      "sha_modelo": "7a3bc6b66deed8394700bf30d395f716986b71d214f82c73e2abdc69eacff4da",
+      "backbone": "resnet50",
+      "sha_valid": "3d2c422b463f1598cf4006012800a0eb3c1acc55e607e1df162670aa8537be2e",
+      "sha_metricas": "9835034eb59e9a920a270362b559100188453798228ec99dc00833eadc099988",
+      "sha_acta": "54e02c167655b9b0d028b7221869fe6a6e9427a792019791394ac348a3f89e03",
+      "sha_resultado": "df02bc4910173e8ee40b504fd9a7a8551560f306430c8f43544fb17ed3eb28f4",
+      "mejor_epoca": 26,
+      "macro_f1": 0.8532914145137717
+    }
+  },
+  "sha_comparacion_ponderacion": "bbfca995838ef348f6596bda33af8cfb4522ac4ee8d853cdae3c41665afc4cf0",
+  "sha_diferencias_ponderacion": "116a4a9596948985cb05e01f83a63082d699fb0727362677383301af34024439"
+}

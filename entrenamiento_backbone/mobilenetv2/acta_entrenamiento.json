@@ -1,0 +1,26 @@
+{
+  "modelo": "mobilenetv2",
+  "estado": "entrenamiento_finalizado",
+  "firma_protocolo": "c76202eccf256e1e768329a14916dc7f9f09353ccb9d5f9fdfd16cbdff6f3a1b",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "epocas_ejecutadas": 30,
+  "mejor_epoca": 27,
+  "mejor_val_macro_f1": 0.8347928524017334,
+  "mejor_val_accuracy": 0.8703352212905884,
+  "mejor_val_loss": 0.5132843255996704,
+  "segundos_entrenamiento": 4415.468994299881,
+  "params_totales": 2587462,
+  "params_entrenables": 329478,
+  "backbone": "mobilenetv2_1.00_224",
+  "forma_gradcam": [
+    1,
+    7,
+    7,
+    1280
+  ],
+  "gradcam_layer": "gradcam_features",
+  "logits_layer": "logits",
+  "sha_pesos": "471fe582d7408c3a5424daf93b53feaf6306498b5d812d8d5832db7103c0c9d4",
+  "sha_modelo": "51d48ff8f1e114d43133e98b8c622912b126c4df4a11b642938736a19ef27627",
+  "sha_historial": "40ef5a41cd1ec11dc4b7e9eb91ed0cfa15fac51fe5dd51eb54d85e640375f856"
+}

@@ -1,0 +1,10 @@
+﻿prueba,http_esperado,http_obtenido,estado
+PNG válido,200,200,CONFORME
+JPEG válido,200,200,CONFORME
+TIFF disfrazado,400,400,CONFORME
+Nombre TIFF,400,400,CONFORME
+Archivo corrupto,400,400,CONFORME
+Resolución insuficiente,400,400,CONFORME
+Extensión incompatible,400,400,CONFORME
+Sin archivo,400,400,CONFORME
+Página inicial,200,200,CONFORME

@@ -1,0 +1,49 @@
+{
+  "firma_protocolo": "c76202eccf256e1e768329a14916dc7f9f09353ccb9d5f9fdfd16cbdff6f3a1b",
+  "modelo": "mobilenetv2",
+  "backbone": "mobilenetv2_1.00_224",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "gradcam_layer": "gradcam_features",
+  "logits_layer": "logits",
+  "clases": {
+    "AgeDegeneration": 0,
+    "Cataract": 1,
+    "DiabeticRetinopathy": 2,
+    "Glaucoma": 3,
+    "Healthy": 4,
+    "Myopia": 5
+  },
+  "preprocesamiento_en_modelo": true,
+  "pixel_range": [
+    0,
+    255
+  ],
+  "compiled": {
+    "optimizer": {
+      "name": "adam",
+      "learning_rate": 0.0010000000474974513,
+      "weight_decay": null,
+      "clipnorm": null,
+      "global_clipnorm": null,
+      "clipvalue": null,
+      "use_ema": false,
+      "ema_momentum": 0.99,
+      "ema_overwrite_frequency": null,
+      "loss_scale_factor": null,
+      "gradient_accumulation_steps": null,
+      "beta_1": 0.9,
+      "beta_2": 0.999,
+      "epsilon": 1e-07,
+      "amsgrad": false
+    },
+    "loss": "sparse_categorical_crossentropy",
+    "metrics": [
+      "accuracy",
+      "macro_f1"
+    ]
+  }
+}

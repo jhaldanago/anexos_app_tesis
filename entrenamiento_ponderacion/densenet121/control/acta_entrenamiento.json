@@ -1,0 +1,28 @@
+{
+  "estado": "entrenamiento_finalizado",
+  "modelo": "densenet121",
+  "brazo": "control",
+  "firma_protocolo": "e551487173b5236d03db9d97c4f5cbab4b23a294f60686bd4f3e4032b43b2746",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "sha_cache": "0cff99f1a2a7f6559626374f8a2e0c3a94b5204844706ecc842be178f3bfe56f",
+  "sha_modelo_origen": "24530b2c6ea619b469f778f2f6e0b4a40140f190de3bbb96ac3fd09bcbf8a38d",
+  "sha_encoder": "23635c61c7be8ac10fa9d2620d8000212e4563d801e4c87f35537fb4cbd57056",
+  "sha_inicializacion": "6557965fa109895b96950f292f680b11c8776f51c22c4fb20e380cb3ee60bf2e",
+  "epocas_ejecutadas": 30,
+  "mejor_epoca": 22,
+  "mejor_val_macro_f1": 0.8526914119720459,
+  "segundos_entrenamiento_cabeza": 26.035604000091553,
+  "segundos_extraccion": 411.8556741999928,
+  "gradcam_layer": "gradcam_features",
+  "logits_layer": "logits",
+  "forma_gradcam": [
+    1,
+    7,
+    7,
+    1024
+  ],
+  "sha_cabeza": "0735d7fa1ab71e424fd3a5d77fac743cd14ccfa1829379454177c80912ae6691",
+  "sha_modelo": "dfab129e336e9ae40f533b794364fe3fa9b81f4f885cb4211261d54e1c92da23",
+  "sha_pesos": "753864c3660831f4a90de1b86d37a920352dd8d7f823b203dd5a9fe5af892664",
+  "sha_historial": "27603dedab1f66e2b0c45c364e7b2116d3c3537db7ff2fbdf57e354c49f3724e"
+}

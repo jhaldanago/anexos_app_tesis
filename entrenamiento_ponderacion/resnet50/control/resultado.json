@@ -1,0 +1,16 @@
+{
+  "estado": "evaluacion_finalizada",
+  "firma_protocolo": "e551487173b5236d03db9d97c4f5cbab4b23a294f60686bd4f3e4032b43b2746",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "modelo": "resnet50",
+  "brazo": "control",
+  "mejor_epoca": 29,
+  "epocas": 30,
+  "segundos_cabeza": 60.59701559995301,
+  "segundos_extraccion": 372.1912080999464,
+  "sha_modelo": "a0578c0d64dce67a0abf54876fa0926af1c0e6afc35c1cff0c2f7231ccb3d11b",
+  "sha_metricas": "f6fbc5a85df3283d1be807c1b83f8760882f922ba84a4a930a0bf675eef70840",
+  "sha_reporte": "987b4953d0269bb247126777a6ca1aae76b158f08f6ce927566a1e2173f5f19e",
+  "sha_predicciones_valid": "bb0329ace9c1123ffbe30881d4a53064f441704be3b9cfae574f5d744e6f5823",
+  "test_evaluado": false
+}

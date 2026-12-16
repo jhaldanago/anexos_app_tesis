@@ -1,0 +1,7 @@
+﻿clase,test,aciertos,grupos_aciertos,errores_excluidos
+AgeDegeneration,64,48,48,16
+Cataract,222,198,179,24
+DiabeticRetinopathy,502,465,462,37
+Glaucoma,286,222,212,64
+Healthy,448,403,402,45
+Myopia,56,43,42,13

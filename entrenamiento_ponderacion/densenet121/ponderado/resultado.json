@@ -1,0 +1,16 @@
+{
+  "estado": "evaluacion_finalizada",
+  "firma_protocolo": "e551487173b5236d03db9d97c4f5cbab4b23a294f60686bd4f3e4032b43b2746",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "modelo": "densenet121",
+  "brazo": "ponderado",
+  "mejor_epoca": 24,
+  "epocas": 30,
+  "segundos_cabeza": 25.628917699912563,
+  "segundos_extraccion": 411.8556741999928,
+  "sha_modelo": "a9b62c4e1e75a247e4601b7028b924646f9f3d20d2b764d3b86759137fe29fe3",
+  "sha_metricas": "edc84aec06672fc7192099ca7fee7aa95d3a2613ddf16271c9dde75da3aed626",
+  "sha_reporte": "5c1b259939762b2f60aa239a08eaa0902cb67ca525757fa01b7f6ad285254326",
+  "sha_predicciones_valid": "d7c7022869512f68ffcfd3a2e2cf5f3988bd963da269c6c60711f1cb6d925bd4",
+  "test_evaluado": false
+}

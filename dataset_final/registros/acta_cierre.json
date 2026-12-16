@@ -1,0 +1,74 @@
+{
+  "huella": "052bd48f1e6e75defa9ad816398f01efeec64d64b9fede38a74bccc0cc6d4bb2",
+  "fecha_utc": "2026-11-27T00:12:33.731982+00:00",
+  "estado": "validado",
+  "sha256_manifiesto": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "fuentes": [
+    "AMDNet23",
+    "Eye Diseases Classification",
+    "Mendeley – Retinal Disease Dataset",
+    "RFMiD"
+  ],
+  "clases": [
+    "AgeDegeneration",
+    "Cataract",
+    "DiabeticRetinopathy",
+    "Glaucoma",
+    "Healthy",
+    "Myopia"
+  ],
+  "codigo_clases": {
+    "AgeDegeneration": 0,
+    "Cataract": 1,
+    "DiabeticRetinopathy": 2,
+    "Glaucoma": 3,
+    "Healthy": 4,
+    "Myopia": 5
+  },
+  "archivos_imagen_inventariados": 15082,
+  "imagenes_reales_finales": 10533,
+  "grupos_particion": 10242,
+  "politica_seleccion": "todas_las_candidatas_sin_cap_por_clase",
+  "elegibles_descartadas_por_cupo": 0,
+  "conteos_clase": {
+    "DiabeticRetinopathy": 3347,
+    "Healthy": 2992,
+    "Glaucoma": 1911,
+    "Cataract": 1478,
+    "AgeDegeneration": 430,
+    "Myopia": 375
+  },
+  "conteos_split": {
+    "train": 7374,
+    "valid": 1581,
+    "test": 1578
+  },
+  "pacientes_documentados_imagenes": 0,
+  "sin_paciente_documentado": 10533,
+  "candidatos_visuales": 175986,
+  "parejas_confirmadas": 281,
+  "pares_riesgo_particion": 351,
+  "pares_error_verificacion": 0,
+  "componentes_con_riesgo_diagnostico": 30,
+  "auxiliares_rfmid_no_seleccionadas": 336,
+  "aumentadas": 0,
+  "comprobaciones": [
+    "SHA256 de entradas y salidas",
+    "JPEG RGB 224x224",
+    "inventario exacto",
+    "identidades, riesgos corroborados y pacientes documentados no cruzan splits",
+    "conservación de todas las candidatas",
+    "ninguna copia auxiliar RFMiD",
+    "clases presentes en tres splits"
+  ],
+  "limitaciones": [
+    "IDs de paciente faltantes en fuentes; independencia total por paciente no acreditada",
+    "similitud perceptual de alcance finito; vínculos precautelares no equivalen a identidades confirmadas",
+    "calidad fotográfica no equivale a validez clínica",
+    "AMDNet23 reúne repositorios previos y puede compartir población con RFMiD",
+    "etiquetas por carpeta no verifican ausencia de comorbilidades",
+    "partición interna, no evaluación externa",
+    "relleno potencialmente asociado a fuente; auditar en evaluación posterior",
+    "desequilibrio real entre clases y fuentes; manejar únicamente durante entrenamiento"
+  ]
+}

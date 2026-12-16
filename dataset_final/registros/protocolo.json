@@ -1,0 +1,80 @@
+{
+  "huella": "052bd48f1e6e75defa9ad816398f01efeec64d64b9fede38a74bccc0cc6d4bb2",
+  "codigo": "cf1ae93271b23f897317a5390266dd5c6b8d6c0c035a5a7125768879398f0a23",
+  "configuracion": {
+    "semilla": 42,
+    "clases": [
+      "AgeDegeneration",
+      "Cataract",
+      "DiabeticRetinopathy",
+      "Glaucoma",
+      "Healthy",
+      "Myopia"
+    ],
+    "fracciones": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "lado": 224,
+    "formatos": [
+      ".jpg",
+      ".jpeg",
+      ".jfif",
+      ".png"
+    ],
+    "max_pixeles": 50000000,
+    "min_lado": 224,
+    "brillo_negro": 3.0,
+    "brillo_blanco": 252.0,
+    "contraste_critico": 7.0,
+    "brillo_alerta_min": 14.0,
+    "brillo_alerta_max": 246.0,
+    "contraste_alerta": 20.0,
+    "nitidez_alerta": 5.0,
+    "nitidez_critica": 1.0,
+    "contraste_borroso": 12.0,
+    "campo_min": 0.1,
+    "campo_confiable": 0.12,
+    "ratio_campo_min": 0.6,
+    "ratio_campo_max": 1.67,
+    "retencion_crop": 0.98,
+    "phash_radio": 6,
+    "dhash_cercano": 12,
+    "dhash_fuerte": 6,
+    "corr_estricta": 0.9995,
+    "rmse_estricto": 0.028,
+    "corr_sospecha": 0.94,
+    "orb_matches": 38,
+    "orb_inliers": 30,
+    "orb_ratio": 0.82,
+    "orb_cobertura": 0.2,
+    "orb_error": 1.75,
+    "textura_campo_min": 0.12,
+    "textura_std_min": 0.008,
+    "textura_estricta": 0.96,
+    "textura_riesgo": 0.82,
+    "orb_riesgo_inliers": 20,
+    "orb_riesgo_ratio": 0.7,
+    "orb_riesgo_cobertura": 0.12,
+    "orb_riesgo_error": 3.0,
+    "max_candidatos": 2000000,
+    "jpeg_calidad": 95,
+    "lote": 30,
+    "segundos_lote": 180
+  },
+  "versiones": {
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "pillow": "12.2.0",
+    "scipy": "1.17.1",
+    "opencv": "4.10.0"
+  },
+  "raices": {
+    "AMDNet23": "AMDNet23",
+    "Eye Diseases Classification": "Eye Diseases Classification",
+    "Mendeley – Retinal Disease Dataset": "Mendeley – Retinal Disease Dataset",
+    "RFMiD": "RFMiD"
+  }
+}

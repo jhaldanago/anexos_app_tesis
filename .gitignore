@@ -1,0 +1,35 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Conjuntos de datos
+/datasets origen/
+/dataset_final/train/
+/dataset_final/validation/
+/dataset_final/test/
+
+# Archivos temporales del aplicativo
+**/static/uploads/
+**/static/gradcam/
+
+# Credenciales
+.env
+.env.*
+*.pem
+*.key
+
+# Configuraciones locales
+.vscode/
+.idea/
+
+# Sistema operativo
+Thumbs.db
+.DS_Store

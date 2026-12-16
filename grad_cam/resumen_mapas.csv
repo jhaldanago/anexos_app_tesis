@@ -1,0 +1,9 @@
+﻿modelo,target,estado,n_mapas,alto_nativo,ancho_nativo
+densenet121,AgeDegeneration,positivo,8,7,7
+densenet121,Cataract,positivo,7,7,7
+densenet121,DiabeticRetinopathy,positivo,9,7,7
+densenet121,Glaucoma,positivo,22,7,7
+densenet121,Healthy,positivo,22,7,7
+densenet121,Myopia,positivo,8,7,7
+resnet50,Glaucoma,positivo,5,7,7
+resnet50,Healthy,positivo,4,7,7

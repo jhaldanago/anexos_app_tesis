@@ -1,0 +1,26 @@
+{
+  "modelo": "inceptionv3",
+  "estado": "entrenamiento_finalizado",
+  "firma_protocolo": "c76202eccf256e1e768329a14916dc7f9f09353ccb9d5f9fdfd16cbdff6f3a1b",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "epocas_ejecutadas": 30,
+  "mejor_epoca": 29,
+  "mejor_val_macro_f1": 0.7768301963806152,
+  "mejor_val_accuracy": 0.8058190941810608,
+  "mejor_val_loss": 0.6408782601356506,
+  "segundos_entrenamiento": 5568.310077700065,
+  "params_totales": 22328870,
+  "params_entrenables": 526086,
+  "backbone": "inception_v3",
+  "forma_gradcam": [
+    1,
+    5,
+    5,
+    2048
+  ],
+  "gradcam_layer": "gradcam_features",
+  "logits_layer": "logits",
+  "sha_pesos": "f5a6496643c4f54ed0b11d7a7451500e6707905d22a81d2a6a7fc3c231f7b330",
+  "sha_modelo": "da8d98bb99e89d43992a2c10a01050bf2f5344a233000b47b6f9c515d3c692e0",
+  "sha_historial": "5c73d69a443cdbcb3ad6fac5ce1a2f26b40c33dc0aaf0a58ba74e81da7f59660"
+}

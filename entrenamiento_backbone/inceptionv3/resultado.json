@@ -1,0 +1,15 @@
+{
+  "estado": "evaluacion_train_valid_finalizada",
+  "modelo": "inceptionv3",
+  "firma_protocolo": "c76202eccf256e1e768329a14916dc7f9f09353ccb9d5f9fdfd16cbdff6f3a1b",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "mejor_epoca": 29,
+  "epocas_ejecutadas": 30,
+  "segundos_entrenamiento": 5568.310077700065,
+  "params_totales": 22328870,
+  "params_entrenables": 526086,
+  "metricas_sha256": "548865a26b4f74601595d5ee50311528530f006706a65847d99a4ed46561e531",
+  "sha_modelo": "da8d98bb99e89d43992a2c10a01050bf2f5344a233000b47b6f9c515d3c692e0",
+  "reporte_valid_sha256": "b3707b87c7e57858f53432191aa21bf4f5ab243e339ffd53b59c3f4d461638bf",
+  "test_evaluado": false
+}

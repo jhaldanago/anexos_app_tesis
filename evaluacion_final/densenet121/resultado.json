@@ -1,0 +1,20 @@
+{
+  "estado": "evaluacion_test_finalizada",
+  "firma_protocolo": "8098403fb7da15d89043b5a1b4a39dca9050cdf7cbb69b7946989212f02ddfb4",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "sha_seleccion": "dfb3105e8aec1bf4ce5a56350318b2245dee82d3986425b1698e03f3c9931b42",
+  "modelo": "densenet121",
+  "rol": "principal",
+  "sha_modelo": "2d78aaec876cb5e00becced363d478e6b7d387b3e22a8f9d76c2af15ee490a14",
+  "n_test": 1578,
+  "segundos_inferencia": 76.61278860014863,
+  "test_evaluado": true,
+  "evidencias_sha256": {
+    "predicciones_test.csv": "779573e30f2bcdec9c2a8864cbd85ae8a441ea854e2ad2ca4544239de3b57218",
+    "metricas_globales.csv": "845f669ca9e0a91881403eb90d8c9dbadd5354024ba319a7bd3168d716648811",
+    "metricas_por_clase_test.csv": "abed90cfa4c8a5b4dea72baed95496326d1a0787668dc51b887e4507985f58b9",
+    "matriz_test.csv": "ce4eb0ea77c210a2af00381ad75420ec69c5777f4093b0c5826a4dd5dee089d4",
+    "sensibilidad_fuente_clase_test.csv": "67f2b067297b3ecf15b5e9dc0d1f3005ac37c6548ce80378a1700536c56a7fe5",
+    "precision_recall_auc_test.csv": "58c31413e42d18e618bbf551f6945f5f471d5314d679aaef3d75a6e669b762d2"
+  }
+}

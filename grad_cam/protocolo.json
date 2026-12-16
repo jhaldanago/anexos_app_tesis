@@ -1,0 +1,77 @@
+{
+  "firma": "ae26f0c69af61c06f4c6e25353730d3117bc567117a0a051395e519e04c0b6ea",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "sha_acta_evaluacion": "26b95798111e797b8919254e20837eaa2a954a22394e343ffbb888bec9edd42f",
+  "firma_evaluacion": "8098403fb7da15d89043b5a1b4a39dca9050cdf7cbb69b7946989212f02ddfb4",
+  "sha_seleccion_modelos": "dfb3105e8aec1bf4ce5a56350318b2245dee82d3986425b1698e03f3c9931b42",
+  "modelos": {
+    "densenet121": {
+      "modelo": "densenet121",
+      "rol": "principal",
+      "etapa": "fine_tuning",
+      "brazo_padre": "control",
+      "valid_macro_f1": 0.857829136119316,
+      "ruta_modelo": "entrenamiento_fine_tuning/densenet121/modelo.keras",
+      "sha_modelo": "2d78aaec876cb5e00becced363d478e6b7d387b3e22a8f9d76c2af15ee490a14",
+      "mejor_epoca": 12
+    },
+    "resnet50": {
+      "modelo": "resnet50",
+      "rol": "referencia",
+      "etapa": "padre",
+      "brazo_padre": "ponderado",
+      "valid_macro_f1": 0.8532914145137717,
+      "ruta_modelo": "entrenamiento_ponderacion/resnet50/ponderado/modelo.keras",
+      "sha_modelo": "7a3bc6b66deed8394700bf30d395f716986b71d214f82c73e2abdc69eacff4da",
+      "mejor_epoca": 26
+    }
+  },
+  "clases": [
+    "AgeDegeneration",
+    "Cataract",
+    "DiabeticRetinopathy",
+    "Glaucoma",
+    "Healthy",
+    "Myopia"
+  ],
+  "configuracion": {
+    "semilla": 42,
+    "entrada": [
+      224,
+      224,
+      3
+    ],
+    "capa_espacial": "gradcam_features",
+    "capa_logit": "logits",
+    "capa_probabilidades": "probabilidades",
+    "aciertos_por_clase": 4,
+    "errores_por_clase": 3,
+    "glaucoma_a_healthy": 5,
+    "healthy_a_glaucoma": 3,
+    "alpha": 0.6,
+    "cmap": "jet",
+    "mezcla": "opacidad_constante",
+    "interpolacion": "bilinear",
+    "seleccion": "orden SHA256 de semilla, estrato e id; un grupo por caso principal",
+    "normalizacion": "ReLU / max positivo por mapa; cero si no hay activacion positiva",
+    "modelo_inmutable": true,
+    "modo_inferencia": true
+  },
+  "entorno": {
+    "python": "3.11.18",
+    "tensorflow": "2.17.0",
+    "keras": "3.4.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "sklearn": "1.9.1",
+    "plataforma": "Windows-10-10.0.19045-SP0",
+    "dispositivo": [
+      "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+    ],
+    "determinismo": "activado",
+    "matplotlib": "3.11.2",
+    "pillow": "12.2.0"
+  },
+  "sha_casos": "0e421522d26d441e4d59e16e3441a04b22fe576e77931da76f1c47f56c419318",
+  "n_casos": 50
+}

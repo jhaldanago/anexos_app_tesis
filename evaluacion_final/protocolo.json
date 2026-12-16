@@ -1,0 +1,75 @@
+{
+  "firma": "8098403fb7da15d89043b5a1b4a39dca9050cdf7cbb69b7946989212f02ddfb4",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "firma_fine_tuning": "234b5b5c4c30634c608344c941ebf153c78786dcd6c3fe00b2784adc72253dcb",
+  "firma_ponderacion": "e551487173b5236d03db9d97c4f5cbab4b23a294f60686bd4f3e4032b43b2746",
+  "firma_backbone": "c76202eccf256e1e768329a14916dc7f9f09353ccb9d5f9fdfd16cbdff6f3a1b",
+  "sha_acta_fine_tuning": "5cff3ad15ed73fe9e0d6cbd706a942e0c51817fc5383c7346dd28259f440a3d3",
+  "sha_acta_ponderacion": "edda203ab8815218ab28b2ac35c1f36bbcdb5bf3608df6df2980862bc5fcd0ca",
+  "clases": [
+    "AgeDegeneration",
+    "Cataract",
+    "DiabeticRetinopathy",
+    "Glaucoma",
+    "Healthy",
+    "Myopia"
+  ],
+  "modelos": {
+    "densenet121": {
+      "modelo": "densenet121",
+      "rol": "principal",
+      "etapa": "fine_tuning",
+      "brazo_padre": "control",
+      "valid_macro_f1": 0.857829136119316,
+      "ruta_modelo": "entrenamiento_fine_tuning/densenet121/modelo.keras",
+      "sha_modelo": "2d78aaec876cb5e00becced363d478e6b7d387b3e22a8f9d76c2af15ee490a14",
+      "mejor_epoca": 12
+    },
+    "resnet50": {
+      "modelo": "resnet50",
+      "rol": "referencia",
+      "etapa": "padre",
+      "brazo_padre": "ponderado",
+      "valid_macro_f1": 0.8532914145137717,
+      "ruta_modelo": "entrenamiento_ponderacion/resnet50/ponderado/modelo.keras",
+      "sha_modelo": "7a3bc6b66deed8394700bf30d395f716986b71d214f82c73e2abdc69eacff4da",
+      "mejor_epoca": 26
+    }
+  },
+  "principal": "densenet121",
+  "referencia": "resnet50",
+  "configuracion": {
+    "semilla": 42,
+    "entrada": [
+      224,
+      224,
+      3
+    ],
+    "batch_size": 16,
+    "paralelismo_lectura": 2,
+    "prefetch": 1,
+    "decision": "argmax",
+    "n_bootstrap": 2000,
+    "unidad_bootstrap": "grupo_particion",
+    "preprocesamiento": "embebido en cada modelo; RGB 0-255",
+    "aumentacion": false,
+    "ajuste_pesos": false,
+    "ajuste_umbral": false,
+    "metrica_primaria": "macro_f1",
+    "intervalo": "percentil bootstrap 95%"
+  },
+  "entorno": {
+    "python": "3.11.18",
+    "tensorflow": "2.17.0",
+    "keras": "3.4.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "sklearn": "1.9.1",
+    "plataforma": "Windows-10-10.0.19045-SP0",
+    "dispositivo": [
+      "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+    ],
+    "determinismo": "activado"
+  },
+  "criterio": "maximo macro-F1 de validacion, sin cambiar roles usando test"
+}

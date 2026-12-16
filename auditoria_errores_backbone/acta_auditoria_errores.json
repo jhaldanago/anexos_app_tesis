@@ -1,0 +1,50 @@
+{
+  "estado": "auditoria_validacion_finalizada",
+  "fecha_utc": "2026-11-30T23:02:42.662178+00:00",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "firma_backbone": "c76202eccf256e1e768329a14916dc7f9f09353ccb9d5f9fdfd16cbdff6f3a1b",
+  "imagenes_valid": 1581,
+  "grupos_valid": 1537,
+  "bootstrap_replicas_validas": 2000,
+  "semilla": 42,
+  "modelos": [
+    "densenet121",
+    "resnet50",
+    "mobilenetv2",
+    "inceptionv3"
+  ],
+  "evidencias_sha256": {
+    "densenet121": {
+      "predicciones_valid.csv": "ff801e187dbd83fbf62044ed4f2238ca7bca222cf4f9603463e7edf9801370cd",
+      "matriz_valid.csv": "26bcacde5e3036aeff1cb40ebfb13024900661eacb16ea638c08c827438de9fe",
+      "metricas_globales.csv": "e368d7bdf8309184b7955f4839c79eee8bafebe566ed7129c660f0cf4e494198",
+      "metricas_por_clase_valid.csv": "d06ac5bb7f9dd77cd7781c26d0f76670d4ba192d50720ed6fce390823c3adf5e"
+    },
+    "resnet50": {
+      "predicciones_valid.csv": "8c4509085f6f0cb09f3cb75758a4987e4f18a3ea55c8dae15ee14c9228866d14",
+      "matriz_valid.csv": "6b5a5d1c83e46813750757a04589adc056f6bc4c5cb3c2347d13060dd0a1fdcb",
+      "metricas_globales.csv": "cbbbe58ad82ba76c73b27abd6f515d70333dcaaa97fd49365110348ffd325c18",
+      "metricas_por_clase_valid.csv": "987b4953d0269bb247126777a6ca1aae76b158f08f6ce927566a1e2173f5f19e"
+    },
+    "mobilenetv2": {
+      "predicciones_valid.csv": "2887320e07e0ef2c06529f90d2b7b164113f328f13342c8629e78deff2f357dc",
+      "matriz_valid.csv": "1ab98b399e3f58dd7e6dbb034ea8ef0fe454f8dffecca8c05ca1f196caf4c5b7",
+      "metricas_globales.csv": "6b14765d22a93802751ee9bcaf3aae94c0dc89d8ddb2dbe0a42e5993d1842fef",
+      "metricas_por_clase_valid.csv": "1444ce89a8586a569d8c641399e3e06ab2f2c3b33ffbc60b48bf4979cc06ba3e"
+    },
+    "inceptionv3": {
+      "predicciones_valid.csv": "d3c8d43224661368ae65401b4aa0ccf937e0857f0082e015ac3a72b0593e65c7",
+      "matriz_valid.csv": "e9d42ba878b0b400a862ecca72ff1748adda9661b25a149ae83ce4e6ee320e43",
+      "metricas_globales.csv": "548865a26b4f74601595d5ee50311528530f006706a65847d99a4ed46561e531",
+      "metricas_por_clase_valid.csv": "b3707b87c7e57858f53432191aa21bf4f5ab243e339ffd53b59c3f4d461638bf"
+    }
+  },
+  "test_evaluado": false,
+  "datos_modificados": false,
+  "limitaciones": [
+    "Etiquetas heredadas de fuentes",
+    "IDs de paciente no disponibles",
+    "Intervalos descriptivos sobre validación utilizada para selección",
+    "Fuentes y preprocesamiento potencialmente confundidos"
+  ]
+}

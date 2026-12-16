@@ -1,0 +1,57 @@
+{
+  "estado": "evaluacion_finalizada",
+  "firma_protocolo": "8098403fb7da15d89043b5a1b4a39dca9050cdf7cbb69b7946989212f02ddfb4",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "sha_seleccion": "dfb3105e8aec1bf4ce5a56350318b2245dee82d3986425b1698e03f3c9931b42",
+  "firma_fine_tuning": "234b5b5c4c30634c608344c941ebf153c78786dcd6c3fe00b2784adc72253dcb",
+  "test_evaluado": true,
+  "datos_modificados": false,
+  "modelo_principal": {
+    "modelo": "densenet121",
+    "rol": "principal",
+    "etapa": "fine_tuning",
+    "brazo_padre": "control",
+    "valid_macro_f1": 0.857829136119316,
+    "ruta_modelo": "entrenamiento_fine_tuning/densenet121/modelo.keras",
+    "sha_modelo": "2d78aaec876cb5e00becced363d478e6b7d387b3e22a8f9d76c2af15ee490a14",
+    "mejor_epoca": 12
+  },
+  "modelo_referencia": {
+    "modelo": "resnet50",
+    "rol": "referencia",
+    "etapa": "padre",
+    "brazo_padre": "ponderado",
+    "valid_macro_f1": 0.8532914145137717,
+    "ruta_modelo": "entrenamiento_ponderacion/resnet50/ponderado/modelo.keras",
+    "sha_modelo": "7a3bc6b66deed8394700bf30d395f716986b71d214f82c73e2abdc69eacff4da",
+    "mejor_epoca": 26
+  },
+  "criterio": "maximo macro-F1 de validacion, sin cambiar roles usando test",
+  "n_test": 1578,
+  "grupos_test": 1536,
+  "unidad_analisis": "imagen",
+  "unidad_bootstrap": "grupo_particion",
+  "independencia_paciente_verificable": false,
+  "validacion_externa": false,
+  "ajustes_despues_de_test": false,
+  "clases": [
+    "AgeDegeneration",
+    "Cataract",
+    "DiabeticRetinopathy",
+    "Glaucoma",
+    "Healthy",
+    "Myopia"
+  ],
+  "resultados_sha256": {
+    "densenet121": "db1c68600931e3b257f7438c5439e2226ca4b07927570327ac02f9e74e2af41f",
+    "resnet50": "90c4f23824643a31b66eb765a272663511e05cbcb4f2514e5f6c37e394da7318"
+  },
+  "evidencias_sha256": {
+    "intervalos_confianza_test.csv": "1079371a89250951ed3289c28c287497aa48b9a7a3ab740489163b9f71518f7b",
+    "contraste_pareado_test.csv": "1930e745ee365d545e349f6cbe4c5a216ade2ab984916fb948ef3d08755ac80f",
+    "comparacion_valid_test.csv": "869b39b453e6f561499c58dd9d87e0ff6dfdf249af3cc5c0634b9989528bab50",
+    "detalle_por_clase_valid_test.csv": "a3194e2c8eff8d965cebb87e94211bd1c54cf419a964cc9dcb3c69aa3f4affa5",
+    "detalle_fuente_clase_test.csv": "f556f2dae10f4c5c1988b62e93277a363dcd07dc9e63257ddbf99301a534a2f5"
+  },
+  "fecha_utc": "2026-12-01T12:44:29.064443+00:00"
+}

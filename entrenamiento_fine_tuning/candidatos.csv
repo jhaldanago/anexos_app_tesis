@@ -1,0 +1,3 @@
+﻿modelo,brazo_padre,etapa,valid_macro_f1,valid_log_loss,enfermedad_a_healthy,ruta_modelo,sha_modelo
+densenet121,control,fine_tuning,0.857829136119316,0.3604331605363828,62,entrenamiento_fine_tuning/densenet121/modelo.keras,2d78aaec876cb5e00becced363d478e6b7d387b3e22a8f9d76c2af15ee490a14
+resnet50,ponderado,padre,0.8532914145137717,0.3680564119202906,57,entrenamiento_ponderacion/resnet50/ponderado/modelo.keras,7a3bc6b66deed8394700bf30d395f716986b71d214f82c73e2abdc69eacff4da

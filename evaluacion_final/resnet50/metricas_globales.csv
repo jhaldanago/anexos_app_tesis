@@ -1,0 +1,2 @@
+﻿modelo,rol,split,accuracy,precision_macro,recall_macro,macro_f1,balanced_accuracy,especificidad_macro,auc_macro_ovr,log_loss,n_imagenes,enfermedad_a_healthy,tasa_enfermedad_a_healthy,healthy_a_enfermedad
+resnet50,referencia,test,0.8599493029150824,0.8182674028333213,0.8503142788501354,0.8325930053852658,0.8503142788501354,0.9704248136768587,0.9822887056591337,0.4105691674550267,1578,68,0.06017699115044248,66

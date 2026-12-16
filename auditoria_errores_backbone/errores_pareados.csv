@@ -1,0 +1,7 @@
+﻿modelo_a,modelo_b,ambos_aciertan,solo_a_acierta,solo_b_acierta,ambos_fallan,mismos_errores
+DenseNet-121,ResNet-50,1311,84,82,104,85
+DenseNet-121,MobileNetV2,1284,111,92,94,81
+DenseNet-121,Inception-V3,1201,194,73,113,90
+ResNet-50,MobileNetV2,1289,104,87,101,86
+ResNet-50,Inception-V3,1200,193,74,114,92
+MobileNetV2,Inception-V3,1194,182,80,125,94

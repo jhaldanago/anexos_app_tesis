@@ -1,0 +1,7 @@
+﻿clase,AMDNet23,Eye Diseases Classification,Mendeley – Retinal Disease Dataset,RFMiD,Total,Fuentes_con_imagenes,Proporcion_fuente_dominante,HHI_repositorios
+AgeDegeneration,253,0,0,48,301,2,0.8405,0.7319
+Cataract,316,718,0,0,1034,2,0.6944,0.5756
+DiabeticRetinopathy,334,751,977,281,2343,4,0.417,0.3113
+Glaucoma,0,691,647,0,1338,2,0.5164,0.5005
+Healthy,333,751,543,468,2095,4,0.3585,0.2708
+Myopia,0,0,210,53,263,2,0.7985,0.6782

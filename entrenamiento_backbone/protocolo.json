@@ -1,0 +1,75 @@
+{
+  "firma": "c76202eccf256e1e768329a14916dc7f9f09353ccb9d5f9fdfd16cbdff6f3a1b",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "huella_consolidacion": "052bd48f1e6e75defa9ad816398f01efeec64d64b9fede38a74bccc0cc6d4bb2",
+  "clases": [
+    "AgeDegeneration",
+    "Cataract",
+    "DiabeticRetinopathy",
+    "Glaucoma",
+    "Healthy",
+    "Myopia"
+  ],
+  "modelos": [
+    "resnet50",
+    "mobilenetv2",
+    "densenet121",
+    "inceptionv3"
+  ],
+  "configuracion": {
+    "semilla": 42,
+    "entrada": [
+      224,
+      224,
+      3
+    ],
+    "batch_size": 16,
+    "epocas": 30,
+    "optimizador": "Adam",
+    "learning_rate": 0.001,
+    "loss": "SparseCategoricalCrossentropy",
+    "monitor": "val_macro_f1",
+    "modo": "max",
+    "early_patience": 8,
+    "lr_patience": 4,
+    "lr_factor": 0.5,
+    "lr_min": 1e-06,
+    "min_delta": 0.0,
+    "pesos_iniciales": "imagenet",
+    "backbone_entrenable": false,
+    "backbone_training": false,
+    "cabeza": [
+      "GlobalAveragePooling2D",
+      "Dense(256, relu)",
+      "Dropout(0.3)",
+      "Dense(6, logits)",
+      "Softmax"
+    ],
+    "unidades_dense": 256,
+    "dropout": 0.3,
+    "ponderacion_clases": false,
+    "aumentacion": false,
+    "formato_entrada": "RGB float32 [0,255]",
+    "preprocesamiento_en_modelo": true,
+    "gradcam_layer": "gradcam_features",
+    "logits_layer": "logits",
+    "generadores": "tf.data desde manifiesto; shuffle de rutas en train; evaluación ordenada; sin repeat; drop_remainder=False",
+    "paralelismo_lectura": 2,
+    "prefetch": 1,
+    "precision": "float32",
+    "data_format": "channels_last"
+  },
+  "entorno": {
+    "python": "3.11.18",
+    "tensorflow": "2.17.0",
+    "keras": "3.4.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "sklearn": "1.9.1",
+    "plataforma": "Windows-10-10.0.19045-SP0",
+    "dispositivo": [
+      "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+    ],
+    "determinismo": "activado"
+  }
+}

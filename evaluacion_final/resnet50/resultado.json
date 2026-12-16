@@ -1,0 +1,20 @@
+{
+  "estado": "evaluacion_test_finalizada",
+  "firma_protocolo": "8098403fb7da15d89043b5a1b4a39dca9050cdf7cbb69b7946989212f02ddfb4",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "sha_seleccion": "dfb3105e8aec1bf4ce5a56350318b2245dee82d3986425b1698e03f3c9931b42",
+  "modelo": "resnet50",
+  "rol": "referencia",
+  "sha_modelo": "7a3bc6b66deed8394700bf30d395f716986b71d214f82c73e2abdc69eacff4da",
+  "n_test": 1578,
+  "segundos_inferencia": 65.86751049989834,
+  "test_evaluado": true,
+  "evidencias_sha256": {
+    "predicciones_test.csv": "3ff8cb9a57f5c6edec7c3271badf6b298d853949edd15f72d22c76c1ee6b591e",
+    "metricas_globales.csv": "5c6aa5fb3c683eafa63a754df0503f5abf3f0af5aa9f2103ffaa2c0cd60c05b2",
+    "metricas_por_clase_test.csv": "ea076dc6990b0867bec3822d447340afdbbf7d1e46d90e1b46d91963afd3fc61",
+    "matriz_test.csv": "f844959857c521d5ac61ef81d326079775e55c3616f64097105dc32897d51273",
+    "sensibilidad_fuente_clase_test.csv": "a151e05227c46aa6b20577ad9e211e4bfa6ab2b39538b727a275716a5e1044d6",
+    "precision_recall_auc_test.csv": "4d98c906cf4569951fb5ba3b71057f1fa4eaf3c668d1bcd6380b305710bfa918"
+  }
+}

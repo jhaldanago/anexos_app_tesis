@@ -1,0 +1,65 @@
+﻿modelo,etapa,fuente,clase,soporte,sensibilidad
+densenet121,padre,AMDNet23,AgeDegeneration,54,0.7592592592592593
+densenet121,padre,AMDNet23,Cataract,68,0.9852941176470589
+densenet121,padre,AMDNet23,DiabeticRetinopathy,72,0.8888888888888888
+densenet121,padre,AMDNet23,Healthy,72,0.9027777777777778
+densenet121,padre,Eye Diseases Classification,Cataract,154,0.9090909090909091
+densenet121,padre,Eye Diseases Classification,DiabeticRetinopathy,161,0.937888198757764
+densenet121,padre,Eye Diseases Classification,Glaucoma,148,0.7837837837837838
+densenet121,padre,Eye Diseases Classification,Healthy,161,0.9254658385093167
+densenet121,padre,Mendeley – Retinal Disease Dataset,DiabeticRetinopathy,209,0.9521531100478469
+densenet121,padre,Mendeley – Retinal Disease Dataset,Glaucoma,139,0.7985611510791367
+densenet121,padre,Mendeley – Retinal Disease Dataset,Healthy,116,0.8448275862068966
+densenet121,padre,Mendeley – Retinal Disease Dataset,Myopia,45,0.7111111111111111
+densenet121,padre,RFMiD,AgeDegeneration,11,0.5454545454545454
+densenet121,padre,RFMiD,DiabeticRetinopathy,60,0.9333333333333333
+densenet121,padre,RFMiD,Healthy,100,0.91
+densenet121,padre,RFMiD,Myopia,11,0.8181818181818182
+densenet121,fine_tuning,AMDNet23,AgeDegeneration,54,0.7777777777777778
+densenet121,fine_tuning,AMDNet23,Cataract,68,0.9852941176470589
+densenet121,fine_tuning,AMDNet23,DiabeticRetinopathy,72,0.8888888888888888
+densenet121,fine_tuning,AMDNet23,Healthy,72,0.8888888888888888
+densenet121,fine_tuning,Eye Diseases Classification,Cataract,154,0.8961038961038961
+densenet121,fine_tuning,Eye Diseases Classification,DiabeticRetinopathy,161,0.9440993788819876
+densenet121,fine_tuning,Eye Diseases Classification,Glaucoma,148,0.8648648648648649
+densenet121,fine_tuning,Eye Diseases Classification,Healthy,161,0.8944099378881988
+densenet121,fine_tuning,Mendeley – Retinal Disease Dataset,DiabeticRetinopathy,209,0.9425837320574163
+densenet121,fine_tuning,Mendeley – Retinal Disease Dataset,Glaucoma,139,0.8057553956834532
+densenet121,fine_tuning,Mendeley – Retinal Disease Dataset,Healthy,116,0.8793103448275862
+densenet121,fine_tuning,Mendeley – Retinal Disease Dataset,Myopia,45,0.6222222222222222
+densenet121,fine_tuning,RFMiD,AgeDegeneration,11,0.6363636363636364
+densenet121,fine_tuning,RFMiD,DiabeticRetinopathy,60,0.9333333333333333
+densenet121,fine_tuning,RFMiD,Healthy,100,0.94
+densenet121,fine_tuning,RFMiD,Myopia,11,0.8181818181818182
+resnet50,padre,AMDNet23,AgeDegeneration,54,0.8703703703703703
+resnet50,padre,AMDNet23,Cataract,68,0.9705882352941176
+resnet50,padre,AMDNet23,DiabeticRetinopathy,72,0.7777777777777778
+resnet50,padre,AMDNet23,Healthy,72,0.8888888888888888
+resnet50,padre,Eye Diseases Classification,Cataract,154,0.9090909090909091
+resnet50,padre,Eye Diseases Classification,DiabeticRetinopathy,161,0.9006211180124224
+resnet50,padre,Eye Diseases Classification,Glaucoma,148,0.8716216216216216
+resnet50,padre,Eye Diseases Classification,Healthy,161,0.782608695652174
+resnet50,padre,Mendeley – Retinal Disease Dataset,DiabeticRetinopathy,209,0.9808612440191388
+resnet50,padre,Mendeley – Retinal Disease Dataset,Glaucoma,139,0.8057553956834532
+resnet50,padre,Mendeley – Retinal Disease Dataset,Healthy,116,0.8879310344827587
+resnet50,padre,Mendeley – Retinal Disease Dataset,Myopia,45,0.7777777777777778
+resnet50,padre,RFMiD,AgeDegeneration,11,0.5454545454545454
+resnet50,padre,RFMiD,DiabeticRetinopathy,60,0.8666666666666667
+resnet50,padre,RFMiD,Healthy,100,0.94
+resnet50,padre,RFMiD,Myopia,11,0.9090909090909091
+resnet50,fine_tuning,AMDNet23,AgeDegeneration,54,0.7777777777777778
+resnet50,fine_tuning,AMDNet23,Cataract,68,0.9558823529411765
+resnet50,fine_tuning,AMDNet23,DiabeticRetinopathy,72,0.8611111111111112
+resnet50,fine_tuning,AMDNet23,Healthy,72,0.8611111111111112
+resnet50,fine_tuning,Eye Diseases Classification,Cataract,154,0.9285714285714286
+resnet50,fine_tuning,Eye Diseases Classification,DiabeticRetinopathy,161,0.937888198757764
+resnet50,fine_tuning,Eye Diseases Classification,Glaucoma,148,0.7905405405405406
+resnet50,fine_tuning,Eye Diseases Classification,Healthy,161,0.8509316770186336
+resnet50,fine_tuning,Mendeley – Retinal Disease Dataset,DiabeticRetinopathy,209,0.9808612440191388
+resnet50,fine_tuning,Mendeley – Retinal Disease Dataset,Glaucoma,139,0.7841726618705036
+resnet50,fine_tuning,Mendeley – Retinal Disease Dataset,Healthy,116,0.896551724137931
+resnet50,fine_tuning,Mendeley – Retinal Disease Dataset,Myopia,45,0.7333333333333333
+resnet50,fine_tuning,RFMiD,AgeDegeneration,11,0.36363636363636365
+resnet50,fine_tuning,RFMiD,DiabeticRetinopathy,60,0.9333333333333333
+resnet50,fine_tuning,RFMiD,Healthy,100,0.95
+resnet50,fine_tuning,RFMiD,Myopia,11,0.9090909090909091

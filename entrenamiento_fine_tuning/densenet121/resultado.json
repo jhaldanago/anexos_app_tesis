@@ -1,0 +1,22 @@
+{
+  "estado": "evaluacion_finalizada",
+  "firma_protocolo": "234b5b5c4c30634c608344c941ebf153c78786dcd6c3fe00b2784adc72253dcb",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "modelo": "densenet121",
+  "brazo_padre": "control",
+  "mejor_epoca": 12,
+  "sha_modelo": "2d78aaec876cb5e00becced363d478e6b7d387b3e22a8f9d76c2af15ee490a14",
+  "sha_acta": "e6628fcf098f23f4385d06d97e3500d85472f124eb1a1eea1e219503389c5180",
+  "test_evaluado": false,
+  "evidencias_sha256": {
+    "metricas_por_clase_train.csv": "00699868a0b560e8759f1db589d692115dea4094ce06ffb0367584e24426983f",
+    "matriz_train.csv": "17fc9c09dfc8fdde768aba25e8f04e1f1ffc456ccc186139561378e23457f23e",
+    "predicciones_train.csv": "5ba5a7006757f9b119c432acc56f3f8c94d1cabe6adffec15ab7718520010ca6",
+    "sensibilidad_fuente_clase_train.csv": "0adce05b66a3873d45ca32dac77e89cec79d5f1d667bb35f06ed5d96c6186740",
+    "metricas_por_clase_valid.csv": "d6c4be55d84ea61e8b41a85cee0d97d81b9a4df49fd58d1dfed457baf1779d5f",
+    "matriz_valid.csv": "06c00b7724f384000e8e6529eddd5097d457ea8409102b9ad7abe96513818bfb",
+    "predicciones_valid.csv": "77d18b8cc8b38b4adedcc9d8c3dd2cbefd2521c90ec69b4d4a97d29b8f7ecd71",
+    "sensibilidad_fuente_clase_valid.csv": "6d6729334763bd9e60d8851214e344eb89cdb3c694e4e446aeaecd667a938754",
+    "metricas_globales.csv": "e3e52ee2a26fb1cb572bb6a1c9700e6d92167266a0eddb081f0f64d91a310ffc"
+  }
+}

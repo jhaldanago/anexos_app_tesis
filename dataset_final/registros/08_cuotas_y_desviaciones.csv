@@ -1,0 +1,49 @@
+﻿clase,fuente,split,objetivo_cuota,observado,diferencia
+AgeDegeneration,AMDNet23,train,253,253,0
+AgeDegeneration,AMDNet23,valid,54,54,0
+AgeDegeneration,AMDNet23,test,54,54,0
+AgeDegeneration,RFMiD,train,48,48,0
+AgeDegeneration,RFMiD,valid,11,11,0
+AgeDegeneration,RFMiD,test,10,10,0
+Cataract,AMDNet23,train,316,316,0
+Cataract,AMDNet23,valid,68,68,0
+Cataract,AMDNet23,test,68,68,0
+Cataract,Eye Diseases Classification,train,718,718,0
+Cataract,Eye Diseases Classification,valid,154,154,0
+Cataract,Eye Diseases Classification,test,154,154,0
+DiabeticRetinopathy,AMDNet23,train,334,334,0
+DiabeticRetinopathy,AMDNet23,valid,72,72,0
+DiabeticRetinopathy,AMDNet23,test,72,72,0
+DiabeticRetinopathy,Eye Diseases Classification,train,751,751,0
+DiabeticRetinopathy,Eye Diseases Classification,valid,161,161,0
+DiabeticRetinopathy,Eye Diseases Classification,test,161,161,0
+DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,train,977,977,0
+DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,valid,209,209,0
+DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,test,209,209,0
+DiabeticRetinopathy,RFMiD,train,281,281,0
+DiabeticRetinopathy,RFMiD,valid,60,60,0
+DiabeticRetinopathy,RFMiD,test,60,60,0
+Glaucoma,Eye Diseases Classification,train,691,691,0
+Glaucoma,Eye Diseases Classification,valid,148,148,0
+Glaucoma,Eye Diseases Classification,test,148,148,0
+Glaucoma,Mendeley – Retinal Disease Dataset,train,647,647,0
+Glaucoma,Mendeley – Retinal Disease Dataset,valid,139,139,0
+Glaucoma,Mendeley – Retinal Disease Dataset,test,138,138,0
+Healthy,AMDNet23,train,333,333,0
+Healthy,AMDNet23,valid,72,72,0
+Healthy,AMDNet23,test,71,71,0
+Healthy,Eye Diseases Classification,train,751,751,0
+Healthy,Eye Diseases Classification,valid,161,161,0
+Healthy,Eye Diseases Classification,test,161,161,0
+Healthy,Mendeley – Retinal Disease Dataset,train,543,543,0
+Healthy,Mendeley – Retinal Disease Dataset,valid,116,116,0
+Healthy,Mendeley – Retinal Disease Dataset,test,116,116,0
+Healthy,RFMiD,train,468,468,0
+Healthy,RFMiD,valid,100,100,0
+Healthy,RFMiD,test,100,100,0
+Myopia,Mendeley – Retinal Disease Dataset,train,210,210,0
+Myopia,Mendeley – Retinal Disease Dataset,valid,45,45,0
+Myopia,Mendeley – Retinal Disease Dataset,test,45,45,0
+Myopia,RFMiD,train,53,53,0
+Myopia,RFMiD,valid,11,11,0
+Myopia,RFMiD,test,11,11,0

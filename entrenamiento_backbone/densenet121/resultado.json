@@ -1,0 +1,15 @@
+{
+  "estado": "evaluacion_train_valid_finalizada",
+  "modelo": "densenet121",
+  "firma_protocolo": "c76202eccf256e1e768329a14916dc7f9f09353ccb9d5f9fdfd16cbdff6f3a1b",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "mejor_epoca": 22,
+  "epocas_ejecutadas": 30,
+  "segundos_entrenamiento": 12318.678705299972,
+  "params_totales": 7301446,
+  "params_entrenables": 263942,
+  "metricas_sha256": "e368d7bdf8309184b7955f4839c79eee8bafebe566ed7129c660f0cf4e494198",
+  "sha_modelo": "24530b2c6ea619b469f778f2f6e0b4a40140f190de3bbb96ac3fd09bcbf8a38d",
+  "reporte_valid_sha256": "d06ac5bb7f9dd77cd7781c26d0f76670d4ba192d50720ed6fce390823c3adf5e",
+  "test_evaluado": false
+}

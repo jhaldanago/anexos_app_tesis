@@ -1,0 +1,31 @@
+{
+  "estado": "seleccion_congelada",
+  "firma_protocolo": "8098403fb7da15d89043b5a1b4a39dca9050cdf7cbb69b7946989212f02ddfb4",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "principal": "densenet121",
+  "referencia": "resnet50",
+  "modelos": {
+    "densenet121": {
+      "modelo": "densenet121",
+      "rol": "principal",
+      "etapa": "fine_tuning",
+      "brazo_padre": "control",
+      "valid_macro_f1": 0.857829136119316,
+      "ruta_modelo": "entrenamiento_fine_tuning/densenet121/modelo.keras",
+      "sha_modelo": "2d78aaec876cb5e00becced363d478e6b7d387b3e22a8f9d76c2af15ee490a14",
+      "mejor_epoca": 12
+    },
+    "resnet50": {
+      "modelo": "resnet50",
+      "rol": "referencia",
+      "etapa": "padre",
+      "brazo_padre": "ponderado",
+      "valid_macro_f1": 0.8532914145137717,
+      "ruta_modelo": "entrenamiento_ponderacion/resnet50/ponderado/modelo.keras",
+      "sha_modelo": "7a3bc6b66deed8394700bf30d395f716986b71d214f82c73e2abdc69eacff4da",
+      "mejor_epoca": 26
+    }
+  },
+  "criterio": "maximo macro-F1 de validacion, sin cambiar roles usando test",
+  "fecha_utc": "2026-12-01T12:25:30.221996+00:00"
+}

@@ -1,0 +1,113 @@
+﻿modelo,clase,fuente,metodo224,soporte,aciertos,sensibilidad,grupos,soporte_bajo
+DenseNet-121,AgeDegeneration,AMDNet23,center_crop,46,33,0.717391304347826,46,False
+DenseNet-121,AgeDegeneration,AMDNet23,letterbox,8,8,1.0,8,True
+DenseNet-121,AgeDegeneration,RFMiD,center_crop,5,4,0.8,5,True
+DenseNet-121,AgeDegeneration,RFMiD,letterbox,6,2,0.3333333333333333,6,True
+DenseNet-121,Cataract,AMDNet23,center_crop,61,60,0.9836065573770492,58,False
+DenseNet-121,Cataract,AMDNet23,letterbox,7,7,1.0,7,True
+DenseNet-121,Cataract,Eye Diseases Classification,center_crop,154,140,0.9090909090909091,135,False
+DenseNet-121,DiabeticRetinopathy,AMDNet23,center_crop,55,51,0.9272727272727272,55,False
+DenseNet-121,DiabeticRetinopathy,AMDNet23,letterbox,17,13,0.7647058823529411,17,True
+DenseNet-121,DiabeticRetinopathy,Eye Diseases Classification,center_crop,161,151,0.937888198757764,161,False
+DenseNet-121,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,center_crop,80,76,0.95,80,False
+DenseNet-121,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,letterbox,129,123,0.9534883720930233,127,False
+DenseNet-121,DiabeticRetinopathy,RFMiD,center_crop,51,49,0.9607843137254902,51,False
+DenseNet-121,DiabeticRetinopathy,RFMiD,letterbox,9,7,0.7777777777777778,9,True
+DenseNet-121,Glaucoma,Eye Diseases Classification,center_crop,148,116,0.7837837837837838,137,False
+DenseNet-121,Glaucoma,Mendeley – Retinal Disease Dataset,center_crop,54,43,0.7962962962962963,54,False
+DenseNet-121,Glaucoma,Mendeley – Retinal Disease Dataset,letterbox,85,68,0.8,84,False
+DenseNet-121,Healthy,AMDNet23,center_crop,43,37,0.8604651162790697,43,False
+DenseNet-121,Healthy,AMDNet23,letterbox,29,28,0.9655172413793104,29,False
+DenseNet-121,Healthy,Eye Diseases Classification,center_crop,161,149,0.9254658385093167,161,False
+DenseNet-121,Healthy,Mendeley – Retinal Disease Dataset,center_crop,16,12,0.75,16,True
+DenseNet-121,Healthy,Mendeley – Retinal Disease Dataset,letterbox,100,86,0.86,99,False
+DenseNet-121,Healthy,RFMiD,center_crop,77,68,0.8831168831168831,77,False
+DenseNet-121,Healthy,RFMiD,letterbox,23,23,1.0,23,False
+DenseNet-121,Myopia,Mendeley – Retinal Disease Dataset,center_crop,26,20,0.7692307692307693,26,False
+DenseNet-121,Myopia,Mendeley – Retinal Disease Dataset,letterbox,19,12,0.631578947368421,19,True
+DenseNet-121,Myopia,RFMiD,center_crop,9,8,0.8888888888888888,9,True
+DenseNet-121,Myopia,RFMiD,letterbox,2,1,0.5,2,True
+Inception-V3,AgeDegeneration,AMDNet23,center_crop,46,38,0.8260869565217391,46,False
+Inception-V3,AgeDegeneration,AMDNet23,letterbox,8,8,1.0,8,True
+Inception-V3,AgeDegeneration,RFMiD,center_crop,5,3,0.6,5,True
+Inception-V3,AgeDegeneration,RFMiD,letterbox,6,1,0.16666666666666666,6,True
+Inception-V3,Cataract,AMDNet23,center_crop,61,53,0.8688524590163934,58,False
+Inception-V3,Cataract,AMDNet23,letterbox,7,7,1.0,7,True
+Inception-V3,Cataract,Eye Diseases Classification,center_crop,154,139,0.9025974025974026,135,False
+Inception-V3,DiabeticRetinopathy,AMDNet23,center_crop,55,37,0.6727272727272727,55,False
+Inception-V3,DiabeticRetinopathy,AMDNet23,letterbox,17,12,0.7058823529411765,17,True
+Inception-V3,DiabeticRetinopathy,Eye Diseases Classification,center_crop,161,123,0.7639751552795031,161,False
+Inception-V3,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,center_crop,80,72,0.9,80,False
+Inception-V3,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,letterbox,129,118,0.9147286821705426,127,False
+Inception-V3,DiabeticRetinopathy,RFMiD,center_crop,51,46,0.9019607843137255,51,False
+Inception-V3,DiabeticRetinopathy,RFMiD,letterbox,9,4,0.4444444444444444,9,True
+Inception-V3,Glaucoma,Eye Diseases Classification,center_crop,148,114,0.7702702702702703,137,False
+Inception-V3,Glaucoma,Mendeley – Retinal Disease Dataset,center_crop,54,43,0.7962962962962963,54,False
+Inception-V3,Glaucoma,Mendeley – Retinal Disease Dataset,letterbox,85,57,0.6705882352941176,84,False
+Inception-V3,Healthy,AMDNet23,center_crop,43,38,0.8837209302325582,43,False
+Inception-V3,Healthy,AMDNet23,letterbox,29,25,0.8620689655172413,29,False
+Inception-V3,Healthy,Eye Diseases Classification,center_crop,161,125,0.7763975155279503,161,False
+Inception-V3,Healthy,Mendeley – Retinal Disease Dataset,center_crop,16,10,0.625,16,True
+Inception-V3,Healthy,Mendeley – Retinal Disease Dataset,letterbox,100,79,0.79,99,False
+Inception-V3,Healthy,RFMiD,center_crop,77,67,0.8701298701298701,77,False
+Inception-V3,Healthy,RFMiD,letterbox,23,23,1.0,23,False
+Inception-V3,Myopia,Mendeley – Retinal Disease Dataset,center_crop,26,17,0.6538461538461539,26,False
+Inception-V3,Myopia,Mendeley – Retinal Disease Dataset,letterbox,19,12,0.631578947368421,19,True
+Inception-V3,Myopia,RFMiD,center_crop,9,3,0.3333333333333333,9,True
+Inception-V3,Myopia,RFMiD,letterbox,2,0,0.0,2,True
+MobileNetV2,AgeDegeneration,AMDNet23,center_crop,46,37,0.8043478260869565,46,False
+MobileNetV2,AgeDegeneration,AMDNet23,letterbox,8,7,0.875,8,True
+MobileNetV2,AgeDegeneration,RFMiD,center_crop,5,2,0.4,5,True
+MobileNetV2,AgeDegeneration,RFMiD,letterbox,6,1,0.16666666666666666,6,True
+MobileNetV2,Cataract,AMDNet23,center_crop,61,60,0.9836065573770492,58,False
+MobileNetV2,Cataract,AMDNet23,letterbox,7,7,1.0,7,True
+MobileNetV2,Cataract,Eye Diseases Classification,center_crop,154,143,0.9285714285714286,135,False
+MobileNetV2,DiabeticRetinopathy,AMDNet23,center_crop,55,48,0.8727272727272727,55,False
+MobileNetV2,DiabeticRetinopathy,AMDNet23,letterbox,17,13,0.7647058823529411,17,True
+MobileNetV2,DiabeticRetinopathy,Eye Diseases Classification,center_crop,161,149,0.9254658385093167,161,False
+MobileNetV2,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,center_crop,80,74,0.925,80,False
+MobileNetV2,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,letterbox,129,125,0.9689922480620154,127,False
+MobileNetV2,DiabeticRetinopathy,RFMiD,center_crop,51,46,0.9019607843137255,51,False
+MobileNetV2,DiabeticRetinopathy,RFMiD,letterbox,9,6,0.6666666666666666,9,True
+MobileNetV2,Glaucoma,Eye Diseases Classification,center_crop,148,120,0.8108108108108109,137,False
+MobileNetV2,Glaucoma,Mendeley – Retinal Disease Dataset,center_crop,54,43,0.7962962962962963,54,False
+MobileNetV2,Glaucoma,Mendeley – Retinal Disease Dataset,letterbox,85,67,0.788235294117647,84,False
+MobileNetV2,Healthy,AMDNet23,center_crop,43,38,0.8837209302325582,43,False
+MobileNetV2,Healthy,AMDNet23,letterbox,29,28,0.9655172413793104,29,False
+MobileNetV2,Healthy,Eye Diseases Classification,center_crop,161,140,0.8695652173913043,161,False
+MobileNetV2,Healthy,Mendeley – Retinal Disease Dataset,center_crop,16,10,0.625,16,True
+MobileNetV2,Healthy,Mendeley – Retinal Disease Dataset,letterbox,100,85,0.85,99,False
+MobileNetV2,Healthy,RFMiD,center_crop,77,69,0.8961038961038961,77,False
+MobileNetV2,Healthy,RFMiD,letterbox,23,23,1.0,23,False
+MobileNetV2,Myopia,Mendeley – Retinal Disease Dataset,center_crop,26,17,0.6538461538461539,26,False
+MobileNetV2,Myopia,Mendeley – Retinal Disease Dataset,letterbox,19,10,0.5263157894736842,19,True
+MobileNetV2,Myopia,RFMiD,center_crop,9,7,0.7777777777777778,9,True
+MobileNetV2,Myopia,RFMiD,letterbox,2,1,0.5,2,True
+ResNet-50,AgeDegeneration,AMDNet23,center_crop,46,38,0.8260869565217391,46,False
+ResNet-50,AgeDegeneration,AMDNet23,letterbox,8,7,0.875,8,True
+ResNet-50,AgeDegeneration,RFMiD,center_crop,5,3,0.6,5,True
+ResNet-50,AgeDegeneration,RFMiD,letterbox,6,1,0.16666666666666666,6,True
+ResNet-50,Cataract,AMDNet23,center_crop,61,59,0.9672131147540983,58,False
+ResNet-50,Cataract,AMDNet23,letterbox,7,7,1.0,7,True
+ResNet-50,Cataract,Eye Diseases Classification,center_crop,154,132,0.8571428571428571,135,False
+ResNet-50,DiabeticRetinopathy,AMDNet23,center_crop,55,50,0.9090909090909091,55,False
+ResNet-50,DiabeticRetinopathy,AMDNet23,letterbox,17,13,0.7647058823529411,17,True
+ResNet-50,DiabeticRetinopathy,Eye Diseases Classification,center_crop,161,152,0.9440993788819876,161,False
+ResNet-50,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,center_crop,80,78,0.975,80,False
+ResNet-50,DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,letterbox,129,123,0.9534883720930233,127,False
+ResNet-50,DiabeticRetinopathy,RFMiD,center_crop,51,47,0.9215686274509803,51,False
+ResNet-50,DiabeticRetinopathy,RFMiD,letterbox,9,7,0.7777777777777778,9,True
+ResNet-50,Glaucoma,Eye Diseases Classification,center_crop,148,128,0.8648648648648649,137,False
+ResNet-50,Glaucoma,Mendeley – Retinal Disease Dataset,center_crop,54,47,0.8703703703703703,54,False
+ResNet-50,Glaucoma,Mendeley – Retinal Disease Dataset,letterbox,85,78,0.9176470588235294,84,False
+ResNet-50,Healthy,AMDNet23,center_crop,43,34,0.7906976744186046,43,False
+ResNet-50,Healthy,AMDNet23,letterbox,29,27,0.9310344827586207,29,False
+ResNet-50,Healthy,Eye Diseases Classification,center_crop,161,139,0.8633540372670807,161,False
+ResNet-50,Healthy,Mendeley – Retinal Disease Dataset,center_crop,16,15,0.9375,16,True
+ResNet-50,Healthy,Mendeley – Retinal Disease Dataset,letterbox,100,79,0.79,99,False
+ResNet-50,Healthy,RFMiD,center_crop,77,70,0.9090909090909091,77,False
+ResNet-50,Healthy,RFMiD,letterbox,23,23,1.0,23,False
+ResNet-50,Myopia,Mendeley – Retinal Disease Dataset,center_crop,26,15,0.5769230769230769,26,False
+ResNet-50,Myopia,Mendeley – Retinal Disease Dataset,letterbox,19,11,0.5789473684210527,19,True
+ResNet-50,Myopia,RFMiD,center_crop,9,9,1.0,9,True
+ResNet-50,Myopia,RFMiD,letterbox,2,1,0.5,2,True

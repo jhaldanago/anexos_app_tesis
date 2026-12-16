@@ -1,0 +1,2 @@
+﻿accuracy,precision_macro,recall_macro,macro_f1,balanced_accuracy,especificidad_macro,auc_macro_ovr,log_loss,n_imagenes,enfermedad_a_healthy,tasa_enfermedad_a_healthy,healthy_a_enfermedad
+0.8823529411764706,0.8760903665111902,0.8353996784401652,0.8526914951064372,0.8353996784401652,0.9739644603301141,0.9815595973554062,0.3705110009257264,1581,71,0.0627208480565371,46

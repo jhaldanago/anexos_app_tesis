@@ -1,0 +1,28 @@
+{
+  "estado": "entrenamiento_finalizado",
+  "modelo": "resnet50",
+  "brazo": "ponderado",
+  "firma_protocolo": "e551487173b5236d03db9d97c4f5cbab4b23a294f60686bd4f3e4032b43b2746",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "sha_cache": "34d4bd890276134b81e9b1feae03123485e6529995f54551b9d78fd69796d3f7",
+  "sha_modelo_origen": "1bfc272028333777da8f9b6e7b8b63fe4873ed23db04881c56a105d5d31a6cde",
+  "sha_encoder": "4ff32ce9cacc10166b8b7c5d8bbbcee033e243a6846ef8d2e30699811dc3d71c",
+  "sha_inicializacion": "a3dcc037aa3ad8487081dd68de1ec36631531657a49889b6cbc97d0226d673ac",
+  "epocas_ejecutadas": 30,
+  "mejor_epoca": 26,
+  "mejor_val_macro_f1": 0.8532914519309998,
+  "segundos_entrenamiento_cabeza": 62.09933470003307,
+  "segundos_extraccion": 372.1912080999464,
+  "gradcam_layer": "gradcam_features",
+  "logits_layer": "logits",
+  "forma_gradcam": [
+    1,
+    7,
+    7,
+    2048
+  ],
+  "sha_cabeza": "6f08e06aeb132a7ef5afd2c2abdf730f5d18ddb43289ca5d4f4b1c101d7b023d",
+  "sha_modelo": "7a3bc6b66deed8394700bf30d395f716986b71d214f82c73e2abdc69eacff4da",
+  "sha_pesos": "320e0bd914162f73decc09504d8fe0ff4471b4681d34a9ed90e9b47795d6a6a9",
+  "sha_historial": "36dfeffcf23f579e0c5d2b899a72db38e64ba4e4791cd66d9dc12e5345c84f43"
+}

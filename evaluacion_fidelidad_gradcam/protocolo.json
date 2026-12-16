@@ -1,0 +1,97 @@
+{
+  "firma": "228a9f0848fbbc78ee5d5473e26eb2d1abde750829eeed8d7edafebac433d45b",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "sha_acta_evaluacion": "26b95798111e797b8919254e20837eaa2a954a22394e343ffbb888bec9edd42f",
+  "firma_evaluacion": "8098403fb7da15d89043b5a1b4a39dca9050cdf7cbb69b7946989212f02ddfb4",
+  "sha_acta_gradcam": "611bdbc9910a463ee48b121a7e12b0bf43132d2413f8337e26848cd1bbb3ab3a",
+  "firma_gradcam": "ae26f0c69af61c06f4c6e25353730d3117bc567117a0a051395e519e04c0b6ea",
+  "sha_acta_auditoria": "9126c776ec48b45abf66105312fd82d0a9658a5449eba6f5bcf011349bdfe627",
+  "sha_casos_csv": "f02e7977bdafaa6b81fe5e60ff03557b877dcc9cfda423f4f46a2bf75069feff",
+  "sha_casos_previos": "0e421522d26d441e4d59e16e3441a04b22fe576e77931da76f1c47f56c419318",
+  "sha_registro_mapas": "879f70f8f6feebfa052e2ddfeae74daed37a19956c8fa79318afdc1f368ff78d",
+  "modelo": {
+    "modelo": "densenet121",
+    "rol": "principal",
+    "etapa": "fine_tuning",
+    "brazo_padre": "control",
+    "valid_macro_f1": 0.857829136119316,
+    "ruta_modelo": "entrenamiento_fine_tuning/densenet121/modelo.keras",
+    "sha_modelo": "2d78aaec876cb5e00becced363d478e6b7d387b3e22a8f9d76c2af15ee490a14",
+    "mejor_epoca": 12
+  },
+  "clases": [
+    "AgeDegeneration",
+    "Cataract",
+    "DiabeticRetinopathy",
+    "Glaucoma",
+    "Healthy",
+    "Myopia"
+  ],
+  "n_casos": 1379,
+  "configuracion": {
+    "semilla": 42,
+    "entrada": [
+      224,
+      224,
+      3
+    ],
+    "rejilla": [
+      7,
+      7
+    ],
+    "bloque_px": 32,
+    "pasos_bloques": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      49
+    ],
+    "replicas_aleatorias": 20,
+    "sustituciones": [
+      "desenfoque",
+      "negro"
+    ],
+    "sustitucion_principal": "desenfoque",
+    "radio_gauss": 16,
+    "lote": 8,
+    "replicas_bootstrap": 2000,
+    "nivel_ic": 0.95,
+    "alpha": 0.05,
+    "criterio": "AUC aleatoria media menos AUC Grad-CAM, target fijo; Wilcoxon greater",
+    "empates": "permutacion reproducible independiente; orden descendente estable",
+    "seleccion": "todos los aciertos archivados de DenseNet121 en test; target igual a etiqueta anotada",
+    "area": "49 bloques de igual area en todo el cuadro; no se segmenta retina",
+    "aopc": "promedio de p0 - pk para pasos no nulos",
+    "modo_inferencia": true,
+    "modelo_inmutable": true,
+    "capa_espacial": "gradcam_features",
+    "capa_logit": "logits",
+    "capa_prob": "probabilidades",
+    "normalizacion": "ReLU/max positivo; cero si no hay activacion positiva",
+    "interpolacion": "bilinear",
+    "cmap": "jet",
+    "alpha_visual": 0.6
+  },
+  "entorno": {
+    "python": "3.11.18",
+    "tensorflow": "2.17.0",
+    "keras": "3.4.1",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.17.1",
+    "pillow": "12.2.0",
+    "matplotlib": "3.11.2",
+    "plataforma": "Windows-10-10.0.19045-SP0",
+    "determinismo": "activado",
+    "dispositivos": [
+      "PhysicalDevice(name='/physical_device:CPU:0', device_type='CPU')"
+    ]
+  }
+}

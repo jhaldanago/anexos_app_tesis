@@ -1,0 +1,11 @@
+{
+  "firma_protocolo": "e551487173b5236d03db9d97c4f5cbab4b23a294f60686bd4f3e4032b43b2746",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "sha_modelo_origen": "24530b2c6ea619b469f778f2f6e0b4a40140f190de3bbb96ac3fd09bcbf8a38d",
+  "sha_encoder": "23635c61c7be8ac10fa9d2620d8000212e4563d801e4c87f35537fb4cbd57056",
+  "sha_cache": "0cff99f1a2a7f6559626374f8a2e0c3a94b5204844706ecc842be178f3bfe56f",
+  "dimension": 1024,
+  "train": 7374,
+  "valid": 1581,
+  "segundos_extraccion": 411.8556741999928
+}

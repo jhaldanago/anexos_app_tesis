@@ -1,0 +1,15 @@
+﻿estrato,disponibles,elegibles_antes,grupos_elegibles_antes,solicitados,seleccionados
+glaucoma_a_healthy,42,42,42,5,5
+healthy_a_glaucoma,35,35,35,3,3
+acierto_AgeDegeneration,48,48,48,4,4
+acierto_Cataract,198,198,179,4,4
+acierto_DiabeticRetinopathy,465,465,462,4,4
+acierto_Glaucoma,222,221,211,4,4
+acierto_Healthy,403,403,402,4,4
+acierto_Myopia,43,43,42,4,4
+error_AgeDegeneration,16,16,16,3,3
+error_Cataract,24,24,22,3,3
+error_DiabeticRetinopathy,37,37,37,3,3
+error_Glaucoma,64,59,59,3,3
+error_Healthy,45,42,42,3,3
+error_Myopia,13,13,13,3,3

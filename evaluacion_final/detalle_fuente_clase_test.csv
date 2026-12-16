@@ -1,0 +1,33 @@
+﻿modelo,rol,fuente,clase,soporte,sensibilidad
+densenet121,principal,AMDNet23,AgeDegeneration,54,0.7962962962962963
+densenet121,principal,AMDNet23,Cataract,68,0.8970588235294118
+densenet121,principal,AMDNet23,DiabeticRetinopathy,72,0.7777777777777778
+densenet121,principal,AMDNet23,Healthy,71,0.943661971830986
+densenet121,principal,Eye Diseases Classification,Cataract,154,0.8896103896103896
+densenet121,principal,Eye Diseases Classification,DiabeticRetinopathy,161,0.9440993788819876
+densenet121,principal,Eye Diseases Classification,Glaucoma,148,0.8040540540540541
+densenet121,principal,Eye Diseases Classification,Healthy,161,0.8819875776397516
+densenet121,principal,Mendeley – Retinal Disease Dataset,DiabeticRetinopathy,209,0.9665071770334928
+densenet121,principal,Mendeley – Retinal Disease Dataset,Glaucoma,138,0.7463768115942029
+densenet121,principal,Mendeley – Retinal Disease Dataset,Healthy,116,0.8275862068965517
+densenet121,principal,Mendeley – Retinal Disease Dataset,Myopia,45,0.7333333333333333
+densenet121,principal,RFMiD,AgeDegeneration,10,0.5
+densenet121,principal,RFMiD,DiabeticRetinopathy,60,0.9166666666666666
+densenet121,principal,RFMiD,Healthy,100,0.98
+densenet121,principal,RFMiD,Myopia,11,0.9090909090909092
+resnet50,referencia,AMDNet23,AgeDegeneration,54,0.8703703703703703
+resnet50,referencia,AMDNet23,Cataract,68,0.9558823529411764
+resnet50,referencia,AMDNet23,DiabeticRetinopathy,72,0.7361111111111112
+resnet50,referencia,AMDNet23,Healthy,71,0.8450704225352113
+resnet50,referencia,Eye Diseases Classification,Cataract,154,0.8766233766233766
+resnet50,referencia,Eye Diseases Classification,DiabeticRetinopathy,161,0.906832298136646
+resnet50,referencia,Eye Diseases Classification,Glaucoma,148,0.8108108108108109
+resnet50,referencia,Eye Diseases Classification,Healthy,161,0.8198757763975155
+resnet50,referencia,Mendeley – Retinal Disease Dataset,DiabeticRetinopathy,209,0.9569377990430622
+resnet50,referencia,Mendeley – Retinal Disease Dataset,Glaucoma,138,0.7608695652173914
+resnet50,referencia,Mendeley – Retinal Disease Dataset,Healthy,116,0.8017241379310345
+resnet50,referencia,Mendeley – Retinal Disease Dataset,Myopia,45,0.8222222222222222
+resnet50,referencia,RFMiD,AgeDegeneration,10,0.7
+resnet50,referencia,RFMiD,DiabeticRetinopathy,60,0.85
+resnet50,referencia,RFMiD,Healthy,100,0.97
+resnet50,referencia,RFMiD,Myopia,11,0.8181818181818182

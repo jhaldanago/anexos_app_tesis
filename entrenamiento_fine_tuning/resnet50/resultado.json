@@ -1,0 +1,22 @@
+{
+  "estado": "evaluacion_finalizada",
+  "firma_protocolo": "234b5b5c4c30634c608344c941ebf153c78786dcd6c3fe00b2784adc72253dcb",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "modelo": "resnet50",
+  "brazo_padre": "ponderado",
+  "mejor_epoca": 7,
+  "sha_modelo": "1be8c1733aff7dbe4052f2c23ef325bfe080499618a710d0efaaae29f60bc432",
+  "sha_acta": "8b16fd8823b7403a295185d61b95e841e68ed4fdce50c74f83253bbb2d616228",
+  "test_evaluado": false,
+  "evidencias_sha256": {
+    "metricas_por_clase_train.csv": "138244fe975eafe6985d9e7d439406443efc81c81136cfc5a92cd1b0442b37f4",
+    "matriz_train.csv": "10cc10180ffc41fa8341dd3c99e716cd5fe378e9dbbb13f07c6835772e095b47",
+    "predicciones_train.csv": "5da05f95e1907fc2fd7a5dcd02d36d020b02df7cd4f391346f1c744a79c166db",
+    "sensibilidad_fuente_clase_train.csv": "f61293a7a2924b8e71785d1e0a767ec51d869fa10e55f2ab317cb388e00fd367",
+    "metricas_por_clase_valid.csv": "b9e350568d81a606e2fc644d3c44cc08b3ec2632aa3e4a513d5d724aacf4ad49",
+    "matriz_valid.csv": "c058db8f00ae7427ce6304ef2e37cf64f81e7e5ad18f1e9ff1d3952e4d825feb",
+    "predicciones_valid.csv": "1dd2ddbe1fdeafb90450acdd1b7cc64c7cfc72767031acde8f2a762ce2f6447b",
+    "sensibilidad_fuente_clase_valid.csv": "836401b88dd2a1aa186361d6db233b96c2a794e577c623e4e95ac9a4099426e1",
+    "metricas_globales.csv": "d71b460ef193773417ac24094e13af7d68c5d4f593c132c4efb681a089819436"
+  }
+}

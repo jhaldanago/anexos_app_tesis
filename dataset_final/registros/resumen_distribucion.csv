@@ -1,0 +1,49 @@
+﻿clase,fuente,split,imagenes
+AgeDegeneration,AMDNet23,test,54
+AgeDegeneration,AMDNet23,train,253
+AgeDegeneration,AMDNet23,valid,54
+AgeDegeneration,RFMiD,test,10
+AgeDegeneration,RFMiD,train,48
+AgeDegeneration,RFMiD,valid,11
+Cataract,AMDNet23,test,68
+Cataract,AMDNet23,train,316
+Cataract,AMDNet23,valid,68
+Cataract,Eye Diseases Classification,test,154
+Cataract,Eye Diseases Classification,train,718
+Cataract,Eye Diseases Classification,valid,154
+DiabeticRetinopathy,AMDNet23,test,72
+DiabeticRetinopathy,AMDNet23,train,334
+DiabeticRetinopathy,AMDNet23,valid,72
+DiabeticRetinopathy,Eye Diseases Classification,test,161
+DiabeticRetinopathy,Eye Diseases Classification,train,751
+DiabeticRetinopathy,Eye Diseases Classification,valid,161
+DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,test,209
+DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,train,977
+DiabeticRetinopathy,Mendeley – Retinal Disease Dataset,valid,209
+DiabeticRetinopathy,RFMiD,test,60
+DiabeticRetinopathy,RFMiD,train,281
+DiabeticRetinopathy,RFMiD,valid,60
+Glaucoma,Eye Diseases Classification,test,148
+Glaucoma,Eye Diseases Classification,train,691
+Glaucoma,Eye Diseases Classification,valid,148
+Glaucoma,Mendeley – Retinal Disease Dataset,test,138
+Glaucoma,Mendeley – Retinal Disease Dataset,train,647
+Glaucoma,Mendeley – Retinal Disease Dataset,valid,139
+Healthy,AMDNet23,test,71
+Healthy,AMDNet23,train,333
+Healthy,AMDNet23,valid,72
+Healthy,Eye Diseases Classification,test,161
+Healthy,Eye Diseases Classification,train,751
+Healthy,Eye Diseases Classification,valid,161
+Healthy,Mendeley – Retinal Disease Dataset,test,116
+Healthy,Mendeley – Retinal Disease Dataset,train,543
+Healthy,Mendeley – Retinal Disease Dataset,valid,116
+Healthy,RFMiD,test,100
+Healthy,RFMiD,train,468
+Healthy,RFMiD,valid,100
+Myopia,Mendeley – Retinal Disease Dataset,test,45
+Myopia,Mendeley – Retinal Disease Dataset,train,210
+Myopia,Mendeley – Retinal Disease Dataset,valid,45
+Myopia,RFMiD,test,11
+Myopia,RFMiD,train,53
+Myopia,RFMiD,valid,11

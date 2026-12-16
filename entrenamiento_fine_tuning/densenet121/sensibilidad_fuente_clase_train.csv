@@ -1,0 +1,17 @@
+﻿fuente,clase,soporte,sensibilidad
+AMDNet23,AgeDegeneration,253,0.9841897233201581
+AMDNet23,Cataract,316,1.0
+AMDNet23,DiabeticRetinopathy,334,0.9670658682634731
+AMDNet23,Healthy,333,0.993993993993994
+Eye Diseases Classification,Cataract,718,0.9846796657381616
+Eye Diseases Classification,DiabeticRetinopathy,751,0.9906790945406125
+Eye Diseases Classification,Glaucoma,691,0.9450072358900145
+Eye Diseases Classification,Healthy,751,0.9747003994673769
+Mendeley – Retinal Disease Dataset,DiabeticRetinopathy,977,0.9836233367451381
+Mendeley – Retinal Disease Dataset,Glaucoma,647,0.9165378670788253
+Mendeley – Retinal Disease Dataset,Healthy,543,0.9189686924493554
+Mendeley – Retinal Disease Dataset,Myopia,210,0.9428571428571428
+RFMiD,AgeDegeneration,48,1.0
+RFMiD,DiabeticRetinopathy,281,0.9750889679715302
+RFMiD,Healthy,468,0.9935897435897436
+RFMiD,Myopia,53,1.0

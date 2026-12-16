@@ -1,0 +1,7 @@
+﻿clase_real,AgeDegeneration,Cataract,DiabeticRetinopathy,Glaucoma,Healthy,Myopia
+AgeDegeneration,301,0,0,0,0,0
+Cataract,0,1029,0,4,1,0
+DiabeticRetinopathy,18,2,2261,17,40,5
+Glaucoma,0,1,1,1275,45,16
+Healthy,10,2,2,74,2003,4
+Myopia,0,0,0,0,0,263

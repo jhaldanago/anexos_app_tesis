@@ -1,0 +1,19 @@
+﻿fuente,clase,inventariadas,integridad_valida,calidad_apta,etiqueta_compatible,candidatas_unicas,seleccionadas,ratio_retencion
+AMDNet23,AgeDegeneration,494,471,471,494,361,361,0.7307692307692307
+AMDNet23,Cataract,500,500,481,500,452,452,0.904
+AMDNet23,DiabeticRetinopathy,500,500,500,500,478,478,0.956
+AMDNet23,Healthy,500,500,500,500,476,476,0.952
+Eye Diseases Classification,Cataract,1038,1038,1035,1038,1026,1026,0.9884393063583815
+Eye Diseases Classification,DiabeticRetinopathy,1098,1098,1092,1098,1073,1073,0.9772313296903461
+Eye Diseases Classification,Glaucoma,1007,1007,1004,1007,987,987,0.9801390268123138
+Eye Diseases Classification,Healthy,1074,1074,1073,1074,1073,1073,0.9990689013035382
+Mendeley – Retinal Disease Dataset,,953,953,953,0,0,0,0.0
+Mendeley – Retinal Disease Dataset,DiabeticRetinopathy,1509,1509,1509,1509,1395,1395,0.9244532803180915
+Mendeley – Retinal Disease Dataset,Glaucoma,1349,1349,1349,1349,924,924,0.6849518161601186
+Mendeley – Retinal Disease Dataset,Healthy,1024,1024,1024,1024,775,775,0.7568359375
+Mendeley – Retinal Disease Dataset,Myopia,500,500,500,500,300,300,0.6
+RFMiD,,2322,2322,2320,0,0,0,0.0
+RFMiD,AgeDegeneration,69,69,69,69,69,69,1.0
+RFMiD,DiabeticRetinopathy,401,401,401,401,401,401,1.0
+RFMiD,Healthy,669,669,668,669,668,668,0.9985052316890882
+RFMiD,Myopia,75,75,75,75,75,75,1.0

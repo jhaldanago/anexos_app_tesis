@@ -1,0 +1,45 @@
+{
+  "estado": "entrenamiento_finalizado",
+  "firma_protocolo": "234b5b5c4c30634c608344c941ebf153c78786dcd6c3fe00b2784adc72253dcb",
+  "manifiesto_sha256": "3c0e2700bef95818bad245ad82ff498973e80a0dda2a42b406a209de1cce519d",
+  "modelo": "densenet121",
+  "brazo_padre": "control",
+  "sha_padre": "dfab129e336e9ae40f533b794364fe3fa9b81f4f885cb4211261d54e1c92da23",
+  "epocas_ejecutadas": 15,
+  "mejor_epoca": 12,
+  "mejor_val_macro_f1": 0.8578290939331055,
+  "padre_val_macro_f1": 0.8526914951064372,
+  "segundos": 6303.143109900178,
+  "capas_conv_abiertas": [
+    "conv5_block13_1_conv",
+    "conv5_block13_2_conv",
+    "conv5_block14_1_conv",
+    "conv5_block14_2_conv",
+    "conv5_block15_1_conv",
+    "conv5_block15_2_conv",
+    "conv5_block16_1_conv",
+    "conv5_block16_2_conv"
+  ],
+  "params_entrenables": 894726,
+  "gradcam_layer": "gradcam_features",
+  "logits_layer": "logits",
+  "forma_gradcam": [
+    1,
+    7,
+    7,
+    1024
+  ],
+  "test_evaluado": false,
+  "evidencias_sha256": {
+    "modelo.keras": "2d78aaec876cb5e00becced363d478e6b7d387b3e22a8f9d76c2af15ee490a14",
+    "mejores_pesos.weights.h5": "10277fa3f5d4d2728eb331d7ec48727285746c3d7f2c56d5ef6f3d1b4b7b917e",
+    "historial.csv": "5900b8af7f90a726af8d309144c1cfded9025c5be972664ff22e609a19ff1cf8",
+    "historial_progreso.csv": "acb683d899a6c2d31ac603970289e3c2a41b4a35e9f437ec4aaf0ba19def7779",
+    "resumen_modelo.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "capas_antes.csv": "4a9e59221be86b0933f520baca6e09fba046c562216d5a095f65f50473aff8db",
+    "auditoria_pesos.csv": "b2afa6d1b8e30a5915e985cf6d2caabc0dba63bec9ff525caeeb072466795c2a",
+    "predicciones_padre_valid.csv": "30d0b787be3964e3a09a57ae93ff24055cb76a32a61b963b7ef33f89b24e10c8",
+    "metricas_padre_valid.csv": "f8bd8ccc61a643067d794d75becc8cd88c802591fb115786da4407c2e08bc536",
+    "metricas_por_clase_padre_valid.csv": "d06ac5bb7f9dd77cd7781c26d0f76670d4ba192d50720ed6fce390823c3adf5e"
+  }
+}
